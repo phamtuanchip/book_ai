@@ -124,10 +124,10 @@ thể kèm RAG (Chương 13) tra cứu chính sách thay vì cần model mạnh 
 
 <div class="callout">
 <span class="callout-label">Tình huống B — agent đọc toàn bộ codebase để viết tài liệu kiến trúc</span>
-Yêu cầu: cần context window lớn (nhồi nhiều file), cần suy luận sâu để hiểu quan hệ giữa các module, chạy
-không thường xuyên (không nhạy độ trễ), không có ràng buộc tự host. <strong>Suy luận:</strong> theo sơ đồ
-trên, đi nhánh "không cần tự host" → "cần reasoning sâu" → chọn mô hình đóng, bản mạnh nhất, ưu tiên
-context window lớn hơn là tốc độ.
+Đội cần cập nhật sơ đồ module mỗi lần phát hành. Đừng gửi toàn bộ repo ngay chỉ vì cửa sổ ngữ cảnh đủ
+lớn. Chọn một lát cắt có cây thư mục, các điểm vào, và test liên quan. Yêu cầu mô hình trỏ tới file làm
+căn cứ. So sánh hai lựa chọn trên cùng lát cắt: liên kết mô tả có đúng không, mục nào chưa đủ bằng chứng,
+và mất bao lâu để reviewer sửa. Sau đó mới cân nhắc ngữ cảnh lớn hơn, chi phí và nơi được phép gửi mã.
 </div>
 
 <h2>Cách tra cứu thông tin luôn đúng thời điểm</h2>
@@ -151,6 +151,14 @@ có tích hợp sẵn trong công cụ bạn dùng (IDE, CLI), và tập trung t
 kiểm soát output</em> (Phần II) — kỹ năng đó chuyển đổi được giữa các mô hình, còn việc "mô hình nào đang
 dẫn đầu" thì thay đổi mỗi vài tháng.
 </div>
+
+<p><strong>Nguồn chính thức đã đối chiếu ngày 06/12/2026:</strong>
+<a href="https://developers.openai.com/api/docs/models">OpenAI: catalog model</a>,
+<a href="https://developers.openai.com/api/docs/pricing">OpenAI: giá API</a>,
+<a href="https://platform.claude.com/docs/en/about-claude/models/overview">Anthropic: catalog model</a>,
+<a href="https://ai.google.dev/gemini-api/docs/deprecations">Google: lịch ngừng hỗ trợ Gemini API</a>.
+Ghi ngày kiểm tra, mã model, loại endpoint và giới hạn đã thử vào phiếu chọn. Một model có trong catalog
+không đồng nghĩa công cụ, gói hay khu vực của bạn đã cấp quyền dùng.</p>
 
 <h2>Chi phí ẩn ít người để ý lúc mới chọn mô hình</h2>
 

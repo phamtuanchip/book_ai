@@ -113,6 +113,13 @@ command) — ví dụ một lệnh <code>/deploy-checklist</code> luôn chạy �
 kiểm tra changelog. Đây là cách biến prompt template (Chương 6) thành công cụ thao tác được, không chỉ là
 văn bản để copy-paste.</p>
 
+<p>Trong Claude Code, dùng <code>CLAUDE.md</code> cho quy ước dự án và lệnh kiểm tra; dùng
+<code>.claude/skills/&lt;ten-skill&gt;/SKILL.md</code> cho một quy trình lặp lại. Ví dụ, skill biên tập chỉ
+định đọc HTML, sửa một chương và chạy kiểm tra liên kết, không tự cấp quyền publish hay bỏ qua xác nhận.
+Đối chiếu ngày 06/12/2026: <a href="https://code.claude.com/docs/en/skills">tài liệu skill Claude Code</a>
+và <a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents">tài liệu Copilot agents</a>.
+Chat trong IDE, agent chạy cục bộ và agent cloud không mặc nhiên dùng cùng môi trường hay cùng quyền.</p>
+
 <div class="callout warning">
 <span class="callout-label">Vẫn cần thận trọng</span>
 Agent có quyền chạy lệnh thật trên máy/repo của bạn. Trước khi cho phép agent tự chạy các lệnh có tác

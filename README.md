@@ -1,5 +1,12 @@
-# book_ai — Kế hoạch viết sách
+# book_ai — AI cho người lập trình
 **Đọc online (GitHub Pages): https://phamtuanchip.github.io/book_ai/**
+
+## Bắt đầu trong 5 phút
+
+- [Mục lục HTML](https://phamtuanchip.github.io/book_ai/chapters/index.html) có 26 chương và 5 phụ lục.
+- Muốn thử ngay mà không cần tài khoản AI? Từ repo chạy `node examples/eval-mau.js` (Node.js 20+).
+- Kiểm tra bài lab: `node --test examples/eval-mau.test.js`. Kiểm tra điều hướng HTML: `python3 scripts/check-book.py`.
+- Nội dung HTML là bản cập nhật chính. PDF trong `build/` là bản đã đóng gói, có thể cũ hơn.
 
 ## 1. Mục tiêu cuốn sách
 
@@ -150,18 +157,11 @@ assets/          # ảnh, sơ đồ export (nếu không nhúng inline), css dù
 build/           # output sinh ra sau: pdf/, epub/ — không edit tay, luôn build lại từ chapters/
 ```
 
-## 7. Việc cần làm tiếp theo
+## 7. Tiến độ và việc cần làm tiếp
 
-- [ ] Chốt tên sách và mục lục chi tiết (đến mức heading H3).
-- [ ] Viết outline chi tiết từng chương (bullet nội dung + ví dụ dự kiến + template liên quan) trước khi
-      viết full text.
-- [ ] Dựng cấu trúc thư mục repo (`chapters/`, `templates/`, `assets/`, `build/`) và 1 file CSS/khung HTML
-      dùng chung cho mọi chương (đảm bảo đồng bộ khi build PDF/EPUB sau).
-- [ ] Viết chương mẫu (1 chương Phần I + 1 chương Phần II) để chốt văn phong và khung HTML trước khi viết
-      toàn bộ.
-- [ ] Thiết kế mẫu sơ đồ kiến trúc dùng chung (ký hiệu, màu sắc, style) cho các chương 13, 19, 22, 23 để
-      nhất quán xuyên suốt sách.
-- [ ] Lên danh sách rủi ro bảo mật/agentic cần cập nhật sát thời điểm viết chương 23 (không chốt cứng quá
-      sớm vì bối cảnh thay đổi nhanh).
-- [ ] Sau khi hoàn thành toàn bộ chapters/: chọn công cụ & quy trình build PDF/EPUB (Pandoc, Calibre, hoặc
-      script riêng).
+- [x] Có mục lục HTML, 26 chương và 5 phụ lục prompt.
+- [x] Có bài lab đánh giá output offline và kiểm tra liên kết nội bộ.
+- [x] Có bản PDF đóng gói; nội dung PDF không tự cập nhật khi HTML thay đổi.
+- [ ] Thêm bộ tình huống sát công việc cho từng lộ trình, ghi rõ ca nào chạy local hoặc cần tài khoản.
+- [ ] Rà an toàn và điều kiện sử dụng theo bản phát hành trước khi bổ sung bài lab SDK.
+- [ ] Đóng gói lại PDF sau lượt biên tập tiếp; EPUB chưa có.

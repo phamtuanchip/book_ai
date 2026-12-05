@@ -191,6 +191,19 @@ checklist review ở chương này: mục nào trong checklist, nếu được l
 kiểm soát. Chương 11 khép lại Phần II bằng các case study thực hành end-to-end, kết hợp mọi kỹ thuật đã
 học.</p>
 
+<h2 id="lab-offline">Thử ngay: một bộ đánh giá không cần API key</h2>
+<p>Bạn đang phân tuyến phiếu hỗ trợ. Một câu trả lời đúng nhóm nhưng trích chính sách không tồn tại vẫn
+sai. Trong lab sau, bản ghi thứ ba cố ý mắc lỗi này; dữ liệu là fixture giả, không phải kết quả từ bất
+kỳ model nào.</p>
+<pre><code>node examples/eval-mau.js --inspect
+node examples/eval-mau.js
+node --test examples/eval-mau.test.js</code></pre>
+<p>Chạy từ thư mục gốc repo với Node.js 20 trở lên. Lệnh đầu in 2/3 đạt và thoát mã 1 có chủ đích.
+Lệnh thứ hai in 3/3 đạt sau khi bản ghi thiếu căn cứ trả về “cần kiểm tra”. Lệnh cuối kiểm thêm định
+dạng và nguồn. Thử đổi một mã nguồn trong <a href="https://github.com/phamtuanchip/book_ai/tree/main/examples">thư mục bài lab</a>,
+rồi dự đoán ca nào sẽ hỏng. Khi thử model thật, giữ cùng dữ liệu và tiêu chí, đừng thay đồng thời prompt
+và bộ câu hỏi.</p>
+
 <nav class="chapter-nav">
 <a href="09-lam-viec-voi-cli-agent.html">&larr; Chương 9: Làm việc với Claude Code / CLI agent</a>
 <a href="11-case-study-thuc-hanh.html">Chương 11: Case study thực hành &rarr;</a>
