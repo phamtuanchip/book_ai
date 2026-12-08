@@ -6,7 +6,7 @@
 - [Mục lục HTML](https://phamtuanchip.github.io/book_ai/chapters/index.html) có 26 chương và 5 phụ lục.
 - Muốn thử ngay mà không cần tài khoản AI? Từ repo chạy `node examples/eval-mau.js` (Node.js 20+).
 - Kiểm tra bài lab: `node --test examples/eval-mau.test.js`. Kiểm tra điều hướng HTML: `python3 scripts/check-book.py`.
-- Nội dung HTML là bản cập nhật chính. PDF trong `build/` là bản đã đóng gói, có thể cũ hơn.
+- [Đọc bản cập nhật tháng 12/2026 (PDF, 154 trang)](https://phamtuanchip.github.io/book_ai/AI-cho-nguoi-lap-trinh-2026-12.pdf). Bản HTML hiện chưa bao gồm các thay đổi của ấn bản này.
 
 ## 1. Mục tiêu cuốn sách
 
