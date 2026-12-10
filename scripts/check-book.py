@@ -26,6 +26,16 @@ links = 0
 for path, parser in pages.items():
     if not any(tag == "html" and attrs.get("lang") == "vi" for tag, attrs in parser.tags):
         errors.append(f"{path.relative_to(ROOT)}: thiếu lang=vi")
+    animated_edges = sum("flow-spark" in attrs.get("class", "").split()
+                         for _, attrs in parser.tags)
+    has_arrows = any("marker-end" in attrs for _, attrs in parser.tags)
+    if has_arrows or animated_edges:
+        has_css = any(tag == "link" and urlsplit(attrs.get("href", "")).path.endswith("/flow.css")
+                      for tag, attrs in parser.tags)
+        has_toggle = any(tag == "input" and attrs.get("type") == "checkbox"
+                         for tag, attrs in parser.tags)
+        if not (animated_edges and has_css and has_toggle):
+            errors.append(f"{path.relative_to(ROOT)}: thiếu nét động, stylesheet hoặc nút tắt")
     ids = [attrs["id"] for _, attrs in parser.tags if "id" in attrs]
     if len(ids) != len(set(ids)):
         errors.append(f"{path.relative_to(ROOT)}: ID bị trùng")

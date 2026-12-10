@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 14: Xây dựng agent đơn giản</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -152,7 +153,9 @@ Xem thêm biến thể cho từng loại agent (coder, reviewer, planner...) ở
 <p>Áp vòng lặp mã giả ở trên vào ví dụ cụ thể: người dùng yêu cầu "Kiểm tra đơn hàng #4471, nếu bị trễ
 giao hàng thì báo cho khách qua email". Sơ đồ tuần tự dưới đây cho thấy từng lượt gọi thật:</p>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ tuần tự: User gửi yêu cầu, Agent gọi tool get_order_status rồi send_notification, trả lời User">
 <svg viewBox="0 0 700 320" role="img" aria-label="Sơ đồ tuần tự: User gửi yêu cầu, Agent gọi tool get_order_status rồi send_notification, trả lời User">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
     <!-- lifelines -->
@@ -168,23 +171,29 @@ giao hàng thì báo cho khách qua email". Sơ đồ tuần tự dưới đây 
     <text x="600" y="29" text-anchor="middle" font-weight="700">Tools</text>
 
     <path d="M80 55 L345 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M80 55 L345 55" stroke="#a4442f" fill="none"/>
     <text x="215" y="48" text-anchor="middle" font-size="10.5">"Kiểm tra đơn #4471, báo khách nếu trễ"</text>
 
     <path d="M350 75 L595 75" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M350 75 L595 75" stroke="#a4442f" fill="none"/>
     <text x="470" y="68" text-anchor="middle" font-size="10.5">get_order_status(4471)</text>
 
     <path d="M600 95 L355 95" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#sq1)" stroke-dasharray="3 3"/>
+    <path class="flow-spark" aria-hidden="true" d="M600 95 L355 95" stroke="#6b6b6b" fill="none"/>
     <text x="470" y="88" text-anchor="middle" font-size="10.5">{status: "delayed", email: "a@x.com"}</text>
 
     <text x="470" y="120" text-anchor="middle" font-size="10.5" fill="#6b6b6b">Agent Plan: trạng thái "delayed" → cần gửi thông báo</text>
 
     <path d="M350 145 L595 145" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M350 145 L595 145" stroke="#a4442f" fill="none"/>
     <text x="470" y="138" text-anchor="middle" font-size="10.5">send_notification(a@x.com, "Đơn #4471 bị trễ...")</text>
 
     <path d="M600 165 L355 165" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#sq1)" stroke-dasharray="3 3"/>
+    <path class="flow-spark" aria-hidden="true" d="M600 165 L355 165" stroke="#6b6b6b" fill="none"/>
     <text x="470" y="158" text-anchor="middle" font-size="10.5">{sent: true}</text>
 
     <path d="M350 195 L85 195" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M350 195 L85 195" stroke="#a4442f" fill="none"/>
     <text x="215" y="188" text-anchor="middle" font-size="10.5">"Đơn #4471 đang trễ, đã gửi email báo khách."</text>
 
     <text x="350" y="230" text-anchor="middle" fill="#6b6b6b" font-size="11">2 vòng lặp Plan→Act→Observe (Chương 12) trước khi trả lời cuối cùng</text>
@@ -197,6 +206,7 @@ giao hàng thì báo cho khách qua email". Sơ đồ tuần tự dưới đây 
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Nét liền = lời gọi; nét đứt = kết quả trả về. Agent chỉ gọi <code>send_notification</code> vì
 tự suy luận điều kiện "delayed" khớp với mục tiêu ban đầu — không có bước nào được lập trình cứng.</figcaption>
 </figure>

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 12: AI agent là gì</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -34,7 +35,9 @@ trả lỗi, file không tồn tại) để quyết định bước tiếp theo,
 
 <h2>Vòng lặp cốt lõi: Plan → Act → Observe</h2>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng lặp agent: Plan, Act, Observe">
 <svg viewBox="0 0 640 260" role="img" aria-label="Vòng lặp agent: Plan, Act, Observe">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
     <circle cx="320" cy="130" r="118" fill="none" stroke="#e2ddd3" stroke-dasharray="3 4"/>
@@ -49,8 +52,11 @@ trả lỗi, file không tồn tại) để quyết định bước tiếp theo,
     <text x="125" y="180" text-anchor="middle" font-weight="700">OBSERVE</text>
 
     <path d="M375 55 C 440 75, 490 105, 505 148" stroke="#a4442f" stroke-width="2" fill="none" marker-end="url(#a5)"/>
+    <path class="flow-spark" aria-hidden="true" d="M375 55 C 440 75, 490 105, 505 148" stroke="#a4442f" fill="none"/>
     <path d="M455 195 C 380 225, 260 225, 185 195" stroke="#a4442f" stroke-width="2" fill="none" marker-end="url(#a5)"/>
+    <path class="flow-spark" aria-hidden="true" d="M455 195 C 380 225, 260 225, 185 195" stroke="#a4442f" fill="none"/>
     <path d="M135 148 C 150 105, 200 75, 265 55" stroke="#a4442f" stroke-width="2" fill="none" marker-end="url(#a5)"/>
+    <path class="flow-spark" aria-hidden="true" d="M135 148 C 150 105, 200 75, 265 55" stroke="#a4442f" fill="none"/>
 
     <text x="320" y="250" text-anchor="middle" fill="#6b6b6b" font-size="12">Lặp lại đến khi đạt mục tiêu, hết ngân sách bước, hoặc chạm giới hạn quyền hạn</text>
 
@@ -61,6 +67,7 @@ trả lỗi, file không tồn tại) để quyết định bước tiếp theo,
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Plan (lập kế hoạch bước tiếp theo) → Act (gọi tool thực thi) → Observe (đọc kết quả) → quay lại
 Plan, cho đến khi agent tự đánh giá đã xong việc.</figcaption>
 </figure>

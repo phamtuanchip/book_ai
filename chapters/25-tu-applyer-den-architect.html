@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 25: Từ Applyer đến Architect &amp; Manager</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -132,7 +133,9 @@ an toàn trước đó là gì.</li>
 áp dụng toàn tổ chức, đúng tinh thần leo thang dần theo 3 cấp độ (Chương 17).</li>
 </ol>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Quy trình 4 bước ra quyết định khi mở rộng hệ thống agentic">
 <svg viewBox="0 0 700 110" role="img" aria-label="Quy trình 4 bước ra quyết định khi mở rộng hệ thống agentic">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
     <rect x="5" y="30" width="160" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
@@ -140,18 +143,21 @@ an toàn trước đó là gì.</li>
     <text x="85" y="66" text-anchor="middle" font-size="10">thực sự cần giải quyết</text>
 
     <path d="M170 55 L195 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#dm1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M170 55 L195 55" stroke="#a4442f" fill="none"/>
 
     <rect x="200" y="30" width="160" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="280" y="50" text-anchor="middle" font-weight="700">2. Khung đánh giá</text>
     <text x="280" y="66" text-anchor="middle" font-size="10">kiến trúc (bảng trên)</text>
 
     <path d="M365 55 L390 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#dm1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M365 55 L390 55" stroke="#a4442f" fill="none"/>
 
     <rect x="395" y="30" width="160" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="475" y="50" text-anchor="middle" font-weight="700">3. Định nghĩa</text>
     <text x="475" y="66" text-anchor="middle" font-size="10">tiêu chí rollback</text>
 
     <path d="M560 55 L585 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#dm1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M560 55 L585 55" stroke="#a4442f" fill="none"/>
 
     <rect x="590" y="30" width="105" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="642" y="50" text-anchor="middle" font-weight="700" font-size="11">4. Triển khai</text>
@@ -164,6 +170,7 @@ an toàn trước đó là gì.</li>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Bốn bước áp dụng cho mọi thay đổi kiến trúc — dù nhỏ như thêm 1 tool hay lớn như thêm 1 agent
 mới.</figcaption>
 </figure>

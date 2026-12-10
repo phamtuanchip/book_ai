@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 11: Case study thực hành</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -152,7 +153,9 @@ hơn".
 Đây chính là quy trình bạn sẽ mang theo sang Phần III, nơi các bước này được tự động hoá thành hành vi
 của một AI agent.</p>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Quy trình 5 bước xuyên suốt Phần II: phân rã, ngữ cảnh, code hoặc suy luận, test, review">
 <svg viewBox="0 0 700 130" role="img" aria-label="Quy trình 5 bước xuyên suốt Phần II: phân rã, ngữ cảnh, code hoặc suy luận, test, review">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
     <rect x="5" y="35" width="128" height="55" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
@@ -160,24 +163,28 @@ của một AI agent.</p>
     <text x="69" y="74" text-anchor="middle" font-size="10">Chương 6</text>
 
     <path d="M137 62 L157 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#cs1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M137 62 L157 62" stroke="#a4442f" fill="none"/>
 
     <rect x="162" y="35" width="128" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="226" y="58" text-anchor="middle" font-weight="700">2. Ngữ cảnh</text>
     <text x="226" y="74" text-anchor="middle" font-size="10">Chương 5</text>
 
     <path d="M294 62 L314 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#cs1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M294 62 L314 62" stroke="#a4442f" fill="none"/>
 
     <rect x="319" y="35" width="128" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="383" y="58" text-anchor="middle" font-weight="700">3. Code/suy luận</text>
     <text x="383" y="74" text-anchor="middle" font-size="10">Chương 6, 7</text>
 
     <path d="M451 62 L471 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#cs1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M451 62 L471 62" stroke="#a4442f" fill="none"/>
 
     <rect x="476" y="35" width="105" height="55" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="528" y="58" text-anchor="middle" font-weight="700">4. Test</text>
     <text x="528" y="74" text-anchor="middle" font-size="10">Chương 7</text>
 
     <path d="M585 62 L605 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#cs1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M585 62 L605 62" stroke="#a4442f" fill="none"/>
 
     <rect x="610" y="35" width="85" height="55" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="652" y="58" text-anchor="middle" font-weight="700">5. Review</text>
@@ -190,6 +197,7 @@ của một AI agent.</p>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Quy trình 5 bước tổng hợp toàn bộ Phần II — sẽ được tự động hoá thành vòng lặp agent ở Phần
 III.</figcaption>
 </figure>

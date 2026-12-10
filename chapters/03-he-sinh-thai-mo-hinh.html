@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 3: Hệ sinh thái mô hình &amp; nhà cung cấp</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -66,25 +67,30 @@ phối lại không?</td></tr>
 
 <h2>Sơ đồ quyết định nhanh</h2>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ quyết định chọn nhóm mô hình dựa trên yêu cầu bảo mật, độ phức tạp tác vụ và độ nhạy về chi phí/độ trễ">
 <svg viewBox="0 0 700 260" role="img" aria-label="Sơ đồ quyết định chọn nhóm mô hình dựa trên yêu cầu bảo mật, độ phức tạp tác vụ và độ nhạy về chi phí/độ trễ">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
     <rect x="270" y="10" width="160" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="350" y="37" text-anchor="middle">Bắt đầu chọn mô hình</text>
 
     <path d="M350 55 L350 80" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#d1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M350 55 L350 80" stroke="#6b6b6b" fill="none"/>
 
     <rect x="245" y="83" width="210" height="50" rx="6" fill="#fbeaea" stroke="#a4442f"/>
     <text x="350" y="103" text-anchor="middle" font-weight="700" font-size="11.5">Bắt buộc tự host vì</text>
     <text x="350" y="119" text-anchor="middle" font-size="11.5">bảo mật/tuân thủ?</text>
 
     <path d="M245 108 L110 108 L110 150" stroke="#a4442f" stroke-width="1.5" fill="none" marker-end="url(#d1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M245 108 L110 108 L110 150" stroke="#a4442f" fill="none"/>
     <text x="140" y="100" font-size="11" fill="#6b6b6b">Có</text>
     <rect x="20" y="153" width="180" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="110" y="173" text-anchor="middle" font-size="11.5">Chọn mô hình mở</text>
     <text x="110" y="188" text-anchor="middle" font-size="11.5">(open-weight), tự host</text>
 
     <path d="M455 108 L590 108 L590 150" stroke="#a4442f" stroke-width="1.5" fill="none" marker-end="url(#d1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M455 108 L590 108 L590 150" stroke="#a4442f" fill="none"/>
     <text x="600" y="100" font-size="11" fill="#6b6b6b">Không</text>
 
     <rect x="500" y="153" width="180" height="55" rx="6" fill="#fbeaea" stroke="#a4442f"/>
@@ -92,11 +98,13 @@ phối lại không?</td></tr>
     <text x="590" y="188" text-anchor="middle" font-size="11.5">độ chính xác cao?</text>
 
     <path d="M500 180 L370 180 L370 215" stroke="#a4442f" stroke-width="1.5" fill="none" marker-end="url(#d1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M500 180 L370 180 L370 215" stroke="#a4442f" fill="none"/>
     <text x="420" y="175" font-size="11" fill="#6b6b6b">Có</text>
     <rect x="280" y="218" width="180" height="38" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="370" y="241" text-anchor="middle" font-size="11.5">Dùng mô hình đóng, bản mạnh nhất</text>
 
     <path d="M680 208 L680 238 L470 238" stroke="#a4442f" stroke-width="1.5" fill="none" marker-end="url(#d1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M680 208 L680 238 L470 238" stroke="#a4442f" fill="none"/>
     <text x="650" y="228" font-size="11" fill="#6b6b6b">Không</text>
     <rect x="500" y="218" width="185" height="38" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="592" y="241" text-anchor="middle" font-size="11">Dùng mô hình đóng, bản nhỏ/nhanh/rẻ</text>
@@ -108,6 +116,7 @@ phối lại không?</td></tr>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Sơ đồ rút gọn — chỉ mang tính gợi ý điểm bắt đầu, vẫn cần đối chiếu đủ 8 tiêu chí ở bảng trên
 trước khi chốt.</figcaption>
 </figure>

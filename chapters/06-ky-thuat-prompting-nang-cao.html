@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 6: Kỹ thuật prompting nâng cao</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -73,23 +74,28 @@ hoá việc phân rã nhiệm vụ và thực thi tuần tự thay bạn.</p>
 
 <h2>3. Self-critique / self-refine</h2>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng lặp self-refine: Draft, Critique, Refine, lặp lại đến khi đạt chất lượng">
 <svg viewBox="0 0 640 150" role="img" aria-label="Vòng lặp self-refine: Draft, Critique, Refine, lặp lại đến khi đạt chất lượng">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#232323">
     <rect x="10" y="45" width="140" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="80" y="75" text-anchor="middle">Draft (bản nháp)</text>
 
     <path d="M155 70 L185 70" stroke="#a4442f" stroke-width="2" marker-end="url(#sr1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M155 70 L185 70" stroke="#a4442f" fill="none"/>
 
     <rect x="190" y="45" width="140" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="260" y="75" text-anchor="middle">Critique (tự phê)</text>
 
     <path d="M335 70 L365 70" stroke="#a4442f" stroke-width="2" marker-end="url(#sr1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M335 70 L365 70" stroke="#a4442f" fill="none"/>
 
     <rect x="370" y="45" width="140" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="440" y="75" text-anchor="middle">Refine (sửa lại)</text>
 
     <path d="M440 95 C 440 125, 80 125, 80 95" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#sr1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M440 95 C 440 125, 80 125, 80 95" stroke="#6b6b6b" fill="none"/>
     <text x="260" y="138" text-anchor="middle" fill="#6b6b6b" font-size="11">Lặp lại 1-2 vòng — quá nhiều vòng thường không còn cải thiện đáng kể</text>
 
     <defs>
@@ -99,6 +105,7 @@ hoá việc phân rã nhiệm vụ và thực thi tuần tự thay bạn.</p>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Self-refine: tách sinh và phê bình thành 2 bước riêng, lặp lại có kiểm soát.</figcaption>
 </figure>
 

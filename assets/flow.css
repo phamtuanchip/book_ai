@@ -1,0 +1,48 @@
+/* HTML-only flow animation. The original arrows, nodes and labels stay static
+   below the moving dash layer. No JavaScript or external animation library. */
+.flow-figure { overflow: visible; }
+.flow-control {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  width: fit-content;
+  padding: .25rem .55rem;
+  margin: 0 0 .5rem auto;
+  border: 1px solid var(--border);
+  border-radius: .4rem;
+  color: var(--text);
+  cursor: pointer;
+  font: 600 .8rem/1.4 var(--sans);
+}
+.flow-control input { accent-color: var(--accent); }
+.flow-canvas { overflow-x: auto; padding: 2px; }
+.flow-canvas:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.flow-canvas svg { width: 100%; min-width: 580px; }
+.flow-spark { display: none; pointer-events: none; }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports selector(figure:has(input:checked)) {
+    .flow-figure:has(.flow-control input:checked) .flow-spark {
+      display: inline;
+      stroke: color-mix(in srgb, currentColor 10%, #51a5c7);
+      stroke-width: 2px;
+      stroke-dasharray: 5 11;
+      animation: flow-forward 1.05s linear infinite;
+    }
+  }
+}
+@keyframes flow-forward { to { stroke-dashoffset: -16; } }
+@media (prefers-reduced-motion: reduce) {
+  .flow-control { display: none; }
+}
+@supports not selector(figure:has(input:checked)) {
+  .flow-control { display: none; }
+}
+@media print {
+  .flow-control { display: none; }
+  .flow-canvas { overflow: visible; }
+  .flow-canvas svg { min-width: 0; }
+}

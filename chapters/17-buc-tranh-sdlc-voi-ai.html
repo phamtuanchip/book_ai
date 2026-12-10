@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 17: Bức tranh SDLC với AI</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -20,7 +21,9 @@ AI SDLC cho cả team, không chỉ dùng từng công cụ riêng lẻ.</p>
 
 <h2>SDLC truyền thống, và AI can thiệp ở đâu</h2>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng đời SDLC với các điểm AI can thiệp ở từng giai đoạn">
 <svg viewBox="0 0 760 220" role="img" aria-label="Vòng đời SDLC với các điểm AI can thiệp ở từng giai đoạn">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
     <!-- stages -->
@@ -57,12 +60,19 @@ AI SDLC cho cả team, không chỉ dùng từng công cụ riêng lẻ.</p>
     </g>
 
     <path d="M105 41 L118 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M105 41 L118 41" stroke="#a4442f" fill="none"/>
     <path d="M215 41 L228 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M215 41 L228 41" stroke="#a4442f" fill="none"/>
     <path d="M325 41 L338 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M325 41 L338 41" stroke="#a4442f" fill="none"/>
     <path d="M435 41 L448 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M435 41 L448 41" stroke="#a4442f" fill="none"/>
     <path d="M545 41 L558 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M545 41 L558 41" stroke="#a4442f" fill="none"/>
     <path d="M655 41 L668 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M655 41 L668 41" stroke="#a4442f" fill="none"/>
     <path d="M712 62 C 712 110, 57 110, 57 62" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#a8)"/>
+    <path class="flow-spark" aria-hidden="true" d="M712 62 C 712 110, 57 110, 57 62" stroke="#6b6b6b" fill="none"/>
 
     <!-- AI touchpoints -->
     <text x="57" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Sinh user story,</text>
@@ -95,6 +105,7 @@ AI SDLC cho cả team, không chỉ dùng từng công cụ riêng lẻ.</p>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Vòng đời SDLC và các điểm AI có thể can thiệp ở từng giai đoạn — chi tiết ở Chương 18-21.</figcaption>
 </figure>
 

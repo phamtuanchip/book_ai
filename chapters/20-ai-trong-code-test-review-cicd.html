@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 20: AI trong code, test, review, CI/CD</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -33,30 +34,36 @@ dụng cho mọi người, không riêng ai chủ động nhớ làm.</li>
 
 <h2>AI trong pipeline CI/CD</h2>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Pipeline CI/CD có các bước AI hỗ trợ: review tự động, sinh test bổ sung, sinh release note">
 <svg viewBox="0 0 700 130" role="img" aria-label="Pipeline CI/CD có các bước AI hỗ trợ: review tự động, sinh test bổ sung, sinh release note">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
     <rect x="5" y="40" width="110" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="60" y="67" text-anchor="middle">Mở PR</text>
 
     <path d="M118 62 L143 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a9)"/>
+    <path class="flow-spark" aria-hidden="true" d="M118 62 L143 62" stroke="#a4442f" fill="none"/>
 
     <rect x="148" y="40" width="130" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="213" y="58" text-anchor="middle">AI review tự động</text>
     <text x="213" y="73" text-anchor="middle" font-size="10.5">(comment gợi ý)</text>
 
     <path d="M281 62 L306 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a9)"/>
+    <path class="flow-spark" aria-hidden="true" d="M281 62 L306 62" stroke="#a4442f" fill="none"/>
 
     <rect x="311" y="40" width="130" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="376" y="58" text-anchor="middle">Chạy test +</text>
     <text x="376" y="73" text-anchor="middle" font-size="10.5">gợi ý test thiếu</text>
 
     <path d="M444 62 L469 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a9)"/>
+    <path class="flow-spark" aria-hidden="true" d="M444 62 L469 62" stroke="#a4442f" fill="none"/>
 
     <rect x="474" y="40" width="110" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="529" y="67" text-anchor="middle">Con người merge</text>
 
     <path d="M587 62 L612 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a9)"/>
+    <path class="flow-spark" aria-hidden="true" d="M587 62 L612 62" stroke="#a4442f" fill="none"/>
 
     <rect x="617" y="40" width="78" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="656" y="58" text-anchor="middle" font-size="11">Sinh release</text>
@@ -69,6 +76,7 @@ dụng cho mọi người, không riêng ai chủ động nhớ làm.</li>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>AI hỗ trợ ở nhiều điểm trong pipeline, nhưng bước merge — quyết định cuối cùng — luôn thuộc về
 con người.</figcaption>
 </figure>

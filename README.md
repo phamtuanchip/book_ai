@@ -3,10 +3,10 @@
 
 ## Bắt đầu trong 5 phút
 
-- [Mục lục HTML](https://phamtuanchip.github.io/book_ai/chapters/index.html) có 26 chương và 5 phụ lục.
+- [Mục lục HTML](https://phamtuanchip.github.io/book_ai/chapters/index.html) có 26 chương và 5 phụ lục. Bản HTML **v2026.12.1** thêm 26 sơ đồ luồng SVG động, gồm cả [luồng RAG](https://phamtuanchip.github.io/book_ai/chapters/13-kien-truc-agent-pho-bien.html) và [kiến trúc agentic SDLC](https://phamtuanchip.github.io/book_ai/chapters/22-kien-truc-agentic-sdlc.html). Có thể tắt hiệu ứng ngay trên từng sơ đồ.
 - Muốn thử ngay mà không cần tài khoản AI? Từ repo chạy `node examples/eval-mau.js` (Node.js 20+).
 - Kiểm tra bài lab: `node --test examples/eval-mau.test.js`. Kiểm tra điều hướng HTML: `python3 scripts/check-book.py`.
-- [Đọc bản cập nhật tháng 12/2026 (PDF, 154 trang)](https://phamtuanchip.github.io/book_ai/AI-cho-nguoi-lap-trinh-2026-12.pdf). Bản HTML hiện chưa bao gồm các thay đổi của ấn bản này.
+- [Đọc bản cập nhật tháng 12/2026 (PDF, 154 trang)](https://phamtuanchip.github.io/book_ai/AI-cho-nguoi-lap-trinh-2026-12.pdf). PDF không đổi trong bản phát hành HTML này; nội dung bổ sung riêng của ấn bản PDF vẫn chưa được đưa đầy đủ lên HTML.
 
 ## 1. Mục tiêu cuốn sách
 

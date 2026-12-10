@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 2: Mô hình ngôn ngữ lớn (LLM) hoạt động thế nào</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -23,23 +24,28 @@ giác, đủ dùng cho toàn bộ phần còn lại của sách.</p>
 xem từ (chính xác hơn là <em>token</em>) tiếp theo nên là gì</strong>. Nó lặp lại việc này hàng nghìn
 lần để tạo ra cả một đoạn trả lời.</p>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ vòng lặp dự đoán token tiếp theo">
 <svg viewBox="0 0 700 150" role="img" aria-label="Sơ đồ vòng lặp dự đoán token tiếp theo">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
     <rect x="10" y="55" width="230" height="40" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="125" y="80" text-anchor="middle">"Hôm nay trời rất</text>
 
     <path d="M245 75 L295 75" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow)"/>
+    <path class="flow-spark" aria-hidden="true" d="M245 75 L295 75" stroke="#a4442f" fill="none"/>
 
     <rect x="300" y="55" width="120" height="40" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="360" y="80" text-anchor="middle">mô hình</text>
 
     <path d="M425 75 L475 75" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow)"/>
+    <path class="flow-spark" aria-hidden="true" d="M425 75 L475 75" stroke="#a4442f" fill="none"/>
 
     <rect x="480" y="55" width="90" height="40" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="525" y="80" text-anchor="middle">"đẹp"</text>
 
     <path d="M525 95 C 525 130, 130 130, 130 95" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+    <path class="flow-spark" aria-hidden="true" d="M525 95 C 525 130, 130 130, 130 95" stroke="#6b6b6b" fill="none"/>
     <text x="330" y="140" text-anchor="middle" fill="#6b6b6b">ghép "đẹp" vào chuỗi, lặp lại để sinh token tiếp theo</text>
     <defs>
       <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
@@ -48,6 +54,7 @@ lần để tạo ra cả một đoạn trả lời.</p>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Mỗi lần chỉ đoán một token, rồi ghép vào chuỗi đầu vào để đoán token kế tiếp.</figcaption>
 </figure>
 
@@ -66,7 +73,9 @@ logic cơ bản, và cả cách viết code — tất cả chỉ từ việc l�
 <p>Mô hình bạn chat cùng (ChatGPT, Claude, Gemini...) không chỉ trải qua một bước huấn luyện — mà là kết
 quả của một chuỗi giai đoạn, mỗi giai đoạn dạy mô hình một việc khác nhau:</p>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Ba giai đoạn huấn luyện LLM: pretraining, fine-tuning, RLHF">
 <svg viewBox="0 0 700 130" role="img" aria-label="Ba giai đoạn huấn luyện LLM: pretraining, fine-tuning, RLHF">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
     <rect x="10" y="30" width="205" height="60" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
@@ -75,6 +84,7 @@ quả của một chuỗi giai đoạn, mỗi giai đoạn dạy mô hình một
     <text x="112" y="88" text-anchor="middle" font-size="11">từ kho văn bản khổng lồ</text>
 
     <path d="M220 60 L245 60" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow2)"/>
+    <path class="flow-spark" aria-hidden="true" d="M220 60 L245 60" stroke="#a4442f" fill="none"/>
 
     <rect x="250" y="30" width="205" height="60" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
     <text x="352" y="55" text-anchor="middle" font-weight="700">2. Fine-tuning</text>
@@ -82,6 +92,7 @@ quả của một chuỗi giai đoạn, mỗi giai đoạn dạy mô hình một
     <text x="352" y="88" text-anchor="middle" font-size="11">bằng ví dụ do con người viết</text>
 
     <path d="M460 60 L485 60" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow2)"/>
+    <path class="flow-spark" aria-hidden="true" d="M460 60 L485 60" stroke="#a4442f" fill="none"/>
 
     <rect x="490" y="30" width="205" height="60" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="592" y="55" text-anchor="middle" font-weight="700">3. RLHF / alignment</text>
@@ -95,6 +106,7 @@ quả của một chuỗi giai đoạn, mỗi giai đoạn dạy mô hình một
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Ba giai đoạn chính biến một "cỗ máy đoán token" thành trợ lý hữu ích và an toàn.</figcaption>
 </figure>
 

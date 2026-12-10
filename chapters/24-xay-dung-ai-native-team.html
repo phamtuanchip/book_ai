@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 24: Xây dựng "AI-native team"</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -60,7 +61,9 @@ dòng sang thiết kế, review, quản trị hệ thống — đúng tinh thầ
 người trong SDLC.
 </div>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Ba giai đoạn văn hoá team khi áp dụng AI: nghi ngờ, hưng phấn quá mức, sử dụng có phê phán">
 <svg viewBox="0 0 700 130" role="img" aria-label="Ba giai đoạn văn hoá team khi áp dụng AI: nghi ngờ, hưng phấn quá mức, sử dụng có phê phán">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
     <rect x="10" y="35" width="200" height="55" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
@@ -68,12 +71,14 @@ người trong SDLC.
     <text x="110" y="75" text-anchor="middle" font-size="10.5">"AI không đáng tin"</text>
 
     <path d="M215 62 L245 62" stroke="#a4442f" stroke-width="2" marker-end="url(#tm1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M215 62 L245 62" stroke="#a4442f" fill="none"/>
 
     <rect x="250" y="35" width="200" height="55" rx="6" fill="#fbeaea" stroke="#a4442f"/>
     <text x="350" y="58" text-anchor="middle" font-weight="700">Hưng phấn quá mức</text>
     <text x="350" y="75" text-anchor="middle" font-size="10.5">Vibe coding, tin mù quáng</text>
 
     <path d="M455 62 L485 62" stroke="#a4442f" stroke-width="2" marker-end="url(#tm1)"/>
+    <path class="flow-spark" aria-hidden="true" d="M455 62 L485 62" stroke="#a4442f" fill="none"/>
 
     <rect x="490" y="35" width="200" height="55" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="590" y="58" text-anchor="middle" font-weight="700">Sử dụng có phê phán</text>
@@ -86,6 +91,7 @@ người trong SDLC.
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Team thường đi qua cả 3 giai đoạn — vai trò người dẫn dắt là rút ngắn thời gian ở giai đoạn 1 và
 2, không phải hy vọng team "tự nhiên" đến giai đoạn 3.</figcaption>
 </figure>

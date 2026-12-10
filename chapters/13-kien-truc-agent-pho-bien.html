@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 13: Kiến trúc agent phổ biến</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -29,7 +30,9 @@ agent phải "ôm" quá nhiều loại việc khác nhau, dễ lạc hướng ho
 <p>Khi tác vụ đủ lớn/đa dạng, chia thành nhiều agent chuyên biệt, mỗi agent giỏi một việc, phối hợp với
 nhau. Hai mẫu phổ biến:</p>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Hai mẫu kiến trúc multi-agent: orchestrator-subagent và pipeline tuần tự">
 <svg viewBox="0 0 700 260" role="img" aria-label="Hai mẫu kiến trúc multi-agent: orchestrator-subagent và pipeline tuần tự">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#232323">
     <text x="170" y="20" text-anchor="middle" font-weight="700">Orchestrator / Sub-agent</text>
@@ -44,8 +47,11 @@ nhau. Hai mẫu phổ biến:</p>
     <text x="305" y="157" text-anchor="middle">Sub-agent C</text>
 
     <path d="M150 80 L80 128" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
+    <path class="flow-spark" aria-hidden="true" d="M150 80 L80 128" stroke="#a4442f" fill="none"/>
     <path d="M170 80 L185 128" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
+    <path class="flow-spark" aria-hidden="true" d="M170 80 L185 128" stroke="#a4442f" fill="none"/>
     <path d="M195 80 L295 128" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
+    <path class="flow-spark" aria-hidden="true" d="M195 80 L295 128" stroke="#a4442f" fill="none"/>
 
     <text x="170" y="215" text-anchor="middle" fill="#6b6b6b" font-size="11">Orchestrator giao việc, gộp kết quả,</text>
     <text x="170" y="230" text-anchor="middle" fill="#6b6b6b" font-size="11">quyết định bước tiếp theo</text>
@@ -56,6 +62,7 @@ nhau. Hai mẫu phổ biến:</p>
     <rect x="430" y="100" width="100" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="480" y="127" text-anchor="middle">Agent 1</text>
     <path d="M535 122 L565 122" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
+    <path class="flow-spark" aria-hidden="true" d="M535 122 L565 122" stroke="#a4442f" fill="none"/>
     <rect x="570" y="100" width="100" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
     <text x="620" y="127" text-anchor="middle">Agent 2</text>
 
@@ -69,6 +76,7 @@ nhau. Hai mẫu phổ biến:</p>
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Orchestrator/sub-agent: một agent điều phối giao việc cho các agent chuyên biệt. Pipeline: các
 agent nối tiếp nhau theo trình tự cố định.</figcaption>
 </figure>
@@ -123,19 +131,39 @@ khi mô hình trả lời, hệ thống tìm kiếm (retrieve) thông tin liên 
 liệu nội bộ, codebase, cơ sở tri thức), rồi đưa thông tin đó vào context để mô hình dùng làm căn cứ trả
 lời — thay vì dựa hoàn toàn vào "trí nhớ" từ lúc huấn luyện.</p>
 
-<pre><code>Câu hỏi người dùng
-      │
-      ▼
-Tìm kiếm ngữ nghĩa (embedding) trong kho tài liệu nội bộ
-      │
-      ▼
-Lấy ra đoạn tài liệu liên quan nhất
-      │
-      ▼
-Đưa vào context: "Dựa trên tài liệu sau, trả lời câu hỏi: ..."
-      │
-      ▼
-Mô hình trả lời, có thể trích dẫn nguồn</code></pre>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Luồng RAG: hỏi, tìm kiếm ngữ nghĩa, lấy tài liệu, đưa vào context, trả lời có thể trích dẫn">
+<svg viewBox="0 0 640 440" role="img" aria-label="Luồng RAG: hỏi, tìm kiếm ngữ nghĩa, lấy tài liệu, đưa vào context, trả lời có thể trích dẫn">
+<defs><marker id="rag-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2f5f8f"/></marker></defs>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#232323">
+  <rect x="82" y="12" width="476" height="58" rx="9" fill="#f1efe9" stroke="#6b6b6b"/>
+  <text x="320" y="46" font-size="17" font-weight="700">1. Câu hỏi người dùng</text>
+  <path d="M320 73 V94" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
+    <path class="flow-spark" aria-hidden="true" d="M320 73 V94" stroke="#2f5f8f" fill="none"/>
+  <rect x="82" y="98" width="476" height="58" rx="9" fill="#eef2f6" stroke="#2f5f8f"/>
+  <text x="320" y="122" font-size="17" font-weight="700">2. Tìm kiếm ngữ nghĩa</text>
+  <text x="320" y="141" font-size="14">Embedding trong kho tài liệu nội bộ</text>
+  <path d="M320 159 V180" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
+    <path class="flow-spark" aria-hidden="true" d="M320 159 V180" stroke="#2f5f8f" fill="none"/>
+  <rect x="82" y="184" width="476" height="58" rx="9" fill="#eef2f6" stroke="#2f5f8f"/>
+  <text x="320" y="208" font-size="17" font-weight="700">3. Lấy đoạn tài liệu phù hợp</text>
+  <text x="320" y="227" font-size="14">Chọn các đoạn liên quan nhất</text>
+  <path d="M320 245 V266" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
+    <path class="flow-spark" aria-hidden="true" d="M320 245 V266" stroke="#2f5f8f" fill="none"/>
+  <rect x="82" y="270" width="476" height="58" rx="9" fill="#eef6ee" stroke="#3f7d3f"/>
+  <text x="320" y="294" font-size="17" font-weight="700">4. Đưa tài liệu vào context</text>
+  <text x="320" y="313" font-size="14">Yêu cầu mô hình dựa trên tài liệu đã lấy</text>
+  <path d="M320 331 V352" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
+    <path class="flow-spark" aria-hidden="true" d="M320 331 V352" stroke="#2f5f8f" fill="none"/>
+  <rect x="82" y="356" width="476" height="58" rx="9" fill="#f3e4de" stroke="#a4442f"/>
+  <text x="320" y="380" font-size="17" font-weight="700">5. Mô hình trả lời</text>
+  <text x="320" y="399" font-size="14">Có thể kèm trích dẫn nguồn</text>
+</g>
+</svg>
+  </div>
+<figcaption>RAG tìm và đưa tài liệu vào ngữ cảnh trước khi mô hình trả lời.</figcaption>
+</figure>
 
 <p>RAG thường được kết hợp làm một <em>tool</em> mà agent có thể gọi ("tìm trong tài liệu nội bộ") thay
 vì một bước cố định — agent tự quyết định khi nào cần tra cứu thêm thông tin trước khi trả lời hoặc hành

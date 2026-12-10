@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 16: Quản trị &amp; rủi ro khi dùng agent</title>
 <link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
 </head>
 <body>
 <div class="page">
@@ -57,22 +58,27 @@ cập dữ liệu khách hàng B trong cùng một phiên, kể cả khi dùng c
 
 <h2>Human-in-the-loop: con người ở đúng chỗ, đúng lúc</h2>
 
-<figure>
+<figure class="flow-figure">
+  <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
+  <div class="flow-canvas" tabindex="0" role="region" aria-label="Approval gate: agent đề xuất hành động rủi ro cao, con người phê duyệt trước khi thực thi">
 <svg viewBox="0 0 700 150" role="img" aria-label="Approval gate: agent đề xuất hành động rủi ro cao, con người phê duyệt trước khi thực thi">
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#232323">
     <rect x="10" y="50" width="150" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
     <text x="85" y="80" text-anchor="middle">Agent đề xuất</text>
 
     <path d="M165 75 L195 75" stroke="#a4442f" stroke-width="2" marker-end="url(#a7)"/>
+    <path class="flow-spark" aria-hidden="true" d="M165 75 L195 75" stroke="#a4442f" fill="none"/>
 
     <rect x="200" y="50" width="170" height="50" rx="6" fill="#fbeaea" stroke="#a4442f"/>
     <text x="285" y="70" text-anchor="middle" font-weight="700">Rủi ro cao?</text>
     <text x="285" y="86" text-anchor="middle" font-size="11">(xem bảng cấp độ trên)</text>
 
     <path d="M300 100 L300 125 L560 125" stroke="#a4442f" stroke-width="2" fill="none"/>
+    <path class="flow-spark" aria-hidden="true" d="M300 100 L300 125 L560 125" stroke="#a4442f" fill="none"/>
     <text x="330" y="140" font-size="11" fill="#6b6b6b">Có</text>
 
     <path d="M440 75 L470 75" stroke="#a4442f" stroke-width="2" marker-end="url(#a7)"/>
+    <path class="flow-spark" aria-hidden="true" d="M440 75 L470 75" stroke="#a4442f" fill="none"/>
     <text x="450" y="65" font-size="11" fill="#6b6b6b">Không</text>
 
     <rect x="475" y="50" width="120" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
@@ -89,6 +95,7 @@ cập dữ liệu khách hàng B trong cùng một phiên, kể cả khi dùng c
     </defs>
   </g>
 </svg>
+  </div>
 <figcaption>Approval gate: hành động rủi ro thấp agent tự thực thi; hành động rủi ro cao luôn dừng lại chờ
 con người xác nhận.</figcaption>
 </figure>
