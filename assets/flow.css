@@ -47,3 +47,10 @@
   .flow-canvas { overflow:visible; border:none; }
   .flow-canvas svg { min-width:0; }
 }
+/* Long identifiers and example tables must not widen the chapter on a phone. */
+@media screen and (max-width: 540px) {
+  .page { min-width:0; overflow-wrap:anywhere; }
+  .page table { table-layout:fixed; }
+  .page th, .page td { padding:.45em; }
+  .chapter-nav a { min-width:0; }
+}
