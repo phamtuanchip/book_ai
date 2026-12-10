@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 12: AI agent là gì</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -38,34 +38,15 @@ trả lỗi, file không tồn tại) để quyết định bước tiếp theo,
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng lặp agent: Plan, Act, Observe">
-<svg viewBox="0 0 640 260" role="img" aria-label="Vòng lặp agent: Plan, Act, Observe">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
-    <circle cx="320" cy="130" r="118" fill="none" stroke="#e2ddd3" stroke-dasharray="3 4"/>
-
-    <rect x="255" y="15" width="130" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="320" y="45" text-anchor="middle" font-weight="700">PLAN</text>
-
-    <rect x="450" y="150" width="130" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="515" y="180" text-anchor="middle" font-weight="700">ACT</text>
-
-    <rect x="60" y="150" width="130" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="125" y="180" text-anchor="middle" font-weight="700">OBSERVE</text>
-
-    <path d="M375 55 C 440 75, 490 105, 505 148" stroke="#a4442f" stroke-width="2" fill="none" marker-end="url(#a5)"/>
-    <path class="flow-spark" aria-hidden="true" d="M375 55 C 440 75, 490 105, 505 148" stroke="#a4442f" fill="none"/>
-    <path d="M455 195 C 380 225, 260 225, 185 195" stroke="#a4442f" stroke-width="2" fill="none" marker-end="url(#a5)"/>
-    <path class="flow-spark" aria-hidden="true" d="M455 195 C 380 225, 260 225, 185 195" stroke="#a4442f" fill="none"/>
-    <path d="M135 148 C 150 105, 200 75, 265 55" stroke="#a4442f" stroke-width="2" fill="none" marker-end="url(#a5)"/>
-    <path class="flow-spark" aria-hidden="true" d="M135 148 C 150 105, 200 75, 265 55" stroke="#a4442f" fill="none"/>
-
-    <text x="320" y="250" text-anchor="middle" fill="#6b6b6b" font-size="12">Lặp lại đến khi đạt mục tiêu, hết ngân sách bước, hoặc chạm giới hạn quyền hạn</text>
-
-    <defs>
-      <marker id="a5" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 198" role="img" aria-label="Vòng lặp agent: Plan, Act, Observe">
+<defs><marker id="fd-12-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-12-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-12-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-12-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-12-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M282 62 L314 62" marker-end="url(#fd-12-0-core)"/><path class="flow-spark" d="M282 62 L314 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M566 62 L598 62" marker-end="url(#fd-12-0-core)"/><path class="flow-spark" d="M566 62 L598 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-neutral fd-feedback"><path class="fd-line" d="M724 98 V137 Q724 151 710 151 H170 Q156 151 156 137 V98" marker-end="url(#fd-12-0-neutral)"/><path class="flow-spark" d="M724 98 V137 Q724 151 710 151 H170 Q156 151 156 137 V98" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="156" y="57">PLAN</text><text class="fd-sub" x="156" y="77">Lập kế hoạch</text></g>
+<g class="fd-card fd-core"><rect x="314.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="440" y="57">ACT</text><text class="fd-sub" x="440" y="77">Gọi công cụ</text></g>
+<g class="fd-card fd-data"><rect x="598.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="724" y="57">OBSERVE</text><text class="fd-sub" x="724" y="77">Đọc kết quả</text></g>
+<text class="fd-note" x="440.0" y="176" text-anchor="middle">Lặp đến khi đạt mục tiêu, hết ngân sách bước hoặc chạm giới hạn quyền.</text>
 </svg>
   </div>
 <figcaption>Plan (lập kế hoạch bước tiếp theo) → Act (gọi tool thực thi) → Observe (đọc kết quả) → quay lại

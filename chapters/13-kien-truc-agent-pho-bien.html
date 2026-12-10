@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 13: Kiến trúc agent phổ biến</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -33,48 +33,24 @@ nhau. Hai mẫu phổ biến:</p>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Hai mẫu kiến trúc multi-agent: orchestrator-subagent và pipeline tuần tự">
-<svg viewBox="0 0 700 260" role="img" aria-label="Hai mẫu kiến trúc multi-agent: orchestrator-subagent và pipeline tuần tự">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#232323">
-    <text x="170" y="20" text-anchor="middle" font-weight="700">Orchestrator / Sub-agent</text>
-    <rect x="105" y="35" width="130" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="170" y="62" text-anchor="middle">Orchestrator</text>
-
-    <rect x="10" y="130" width="110" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="65" y="157" text-anchor="middle">Sub-agent A</text>
-    <rect x="130" y="130" width="110" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="185" y="157" text-anchor="middle">Sub-agent B</text>
-    <rect x="250" y="130" width="110" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="305" y="157" text-anchor="middle">Sub-agent C</text>
-
-    <path d="M150 80 L80 128" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
-    <path class="flow-spark" aria-hidden="true" d="M150 80 L80 128" stroke="#a4442f" fill="none"/>
-    <path d="M170 80 L185 128" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
-    <path class="flow-spark" aria-hidden="true" d="M170 80 L185 128" stroke="#a4442f" fill="none"/>
-    <path d="M195 80 L295 128" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
-    <path class="flow-spark" aria-hidden="true" d="M195 80 L295 128" stroke="#a4442f" fill="none"/>
-
-    <text x="170" y="215" text-anchor="middle" fill="#6b6b6b" font-size="11">Orchestrator giao việc, gộp kết quả,</text>
-    <text x="170" y="230" text-anchor="middle" fill="#6b6b6b" font-size="11">quyết định bước tiếp theo</text>
-
-    <line x1="400" y1="10" x2="400" y2="250" stroke="#e2ddd3"/>
-
-    <text x="560" y="20" text-anchor="middle" font-weight="700">Pipeline tuần tự</text>
-    <rect x="430" y="100" width="100" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="480" y="127" text-anchor="middle">Agent 1</text>
-    <path d="M535 122 L565 122" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a6)"/>
-    <path class="flow-spark" aria-hidden="true" d="M535 122 L565 122" stroke="#a4442f" fill="none"/>
-    <rect x="570" y="100" width="100" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="620" y="127" text-anchor="middle">Agent 2</text>
-
-    <text x="560" y="215" text-anchor="middle" fill="#6b6b6b" font-size="11">Mỗi agent hoàn thành xong</text>
-    <text x="560" y="230" text-anchor="middle" fill="#6b6b6b" font-size="11">mới chuyển tiếp cho agent sau</text>
-
-    <defs>
-      <marker id="a6" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 284" role="img" aria-label="Hai mẫu kiến trúc multi-agent: orchestrator-subagent và pipeline tuần tự">
+<defs><marker id="fd-13-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<rect class="fd-panel" x="18" y="17" width="465" height="245" rx="17"/>
+<rect class="fd-panel" x="501" y="17" width="361" height="245" rx="17"/>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M251 126 V139 Q251 151 239 151 H112.167 Q100.167 151 100.167 163 V175" marker-end="url(#fd-13-0-core)"/><path class="flow-spark" d="M251 126 V139 Q251 151 239 151 H112.167 Q100.167 151 100.167 163 V175" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M251 126 L250.5 175" marker-end="url(#fd-13-0-core)"/><path class="flow-spark" d="M251 126 L250.5 175" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M251 126 V139 Q251 151 263 151 H388.833 Q400.833 151 400.833 163 V175" marker-end="url(#fd-13-0-core)"/><path class="flow-spark" d="M251 126 V139 Q251 151 263 151 H388.833 Q400.833 151 400.833 163 V175" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M664.5 154 L698.5 154" marker-end="url(#fd-13-0-core)"/><path class="flow-spark" d="M664.5 154 L698.5 154" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-card fd-neutral"><rect x="131" y="70" width="240" height="56" rx="12"/><text class="fd-title" x="251" y="103">Orchestrator</text></g>
+<g class="fd-card fd-neutral"><rect x="32.0" y="175" width="136.33333333333334" height="49" rx="12"/><text class="fd-title" x="100.167" y="204.5">Sub-agent A</text></g>
+<g class="fd-card fd-core"><rect x="182.33333333333334" y="175" width="136.33333333333334" height="49" rx="12"/><text class="fd-title" x="250.5" y="204.5">Sub-agent B</text></g>
+<g class="fd-card fd-core"><rect x="332.6666666666667" y="175" width="136.33333333333334" height="49" rx="12"/><text class="fd-title" x="400.833" y="204.5">Sub-agent C</text></g>
+<g class="fd-card fd-neutral"><rect x="523.0" y="126" width="141.5" height="56" rx="12"/><text class="fd-title" x="593.75" y="159">Agent 1</text></g>
+<g class="fd-card fd-data"><rect x="698.5" y="126" width="141.5" height="56" rx="12"/><text class="fd-title" x="769.25" y="159">Agent 2</text></g>
+<text class="fd-eyebrow" x="38" y="46" text-anchor="start">01 · ĐIỀU PHỐI SONG SONG</text>
+<text class="fd-eyebrow" x="521" y="46" text-anchor="start">02 · PIPELINE TUẦN TỰ</text>
+<text class="fd-note" x="250" y="246" text-anchor="middle">Giao việc, gộp kết quả và chọn bước kế tiếp</text>
+<text class="fd-note" x="680" y="215" text-anchor="middle">Xong bước trước mới chuyển bước sau</text>
 </svg>
   </div>
 <figcaption>Orchestrator/sub-agent: một agent điều phối giao việc cho các agent chuyên biệt. Pipeline: các
@@ -134,32 +110,17 @@ lời — thay vì dựa hoàn toàn vào "trí nhớ" từ lúc huấn luyện.
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Luồng RAG: hỏi, tìm kiếm ngữ nghĩa, lấy tài liệu, đưa vào context, trả lời có thể trích dẫn">
-<svg viewBox="0 0 640 440" role="img" aria-label="Luồng RAG: hỏi, tìm kiếm ngữ nghĩa, lấy tài liệu, đưa vào context, trả lời có thể trích dẫn">
-<defs><marker id="rag-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2f5f8f"/></marker></defs>
-<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#232323">
-  <rect x="82" y="12" width="476" height="58" rx="9" fill="#f1efe9" stroke="#6b6b6b"/>
-  <text x="320" y="46" font-size="17" font-weight="700">1. Câu hỏi người dùng</text>
-  <path d="M320 73 V94" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
-    <path class="flow-spark" aria-hidden="true" d="M320 73 V94" stroke="#2f5f8f" fill="none"/>
-  <rect x="82" y="98" width="476" height="58" rx="9" fill="#eef2f6" stroke="#2f5f8f"/>
-  <text x="320" y="122" font-size="17" font-weight="700">2. Tìm kiếm ngữ nghĩa</text>
-  <text x="320" y="141" font-size="14">Embedding trong kho tài liệu nội bộ</text>
-  <path d="M320 159 V180" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
-    <path class="flow-spark" aria-hidden="true" d="M320 159 V180" stroke="#2f5f8f" fill="none"/>
-  <rect x="82" y="184" width="476" height="58" rx="9" fill="#eef2f6" stroke="#2f5f8f"/>
-  <text x="320" y="208" font-size="17" font-weight="700">3. Lấy đoạn tài liệu phù hợp</text>
-  <text x="320" y="227" font-size="14">Chọn các đoạn liên quan nhất</text>
-  <path d="M320 245 V266" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
-    <path class="flow-spark" aria-hidden="true" d="M320 245 V266" stroke="#2f5f8f" fill="none"/>
-  <rect x="82" y="270" width="476" height="58" rx="9" fill="#eef6ee" stroke="#3f7d3f"/>
-  <text x="320" y="294" font-size="17" font-weight="700">4. Đưa tài liệu vào context</text>
-  <text x="320" y="313" font-size="14">Yêu cầu mô hình dựa trên tài liệu đã lấy</text>
-  <path d="M320 331 V352" stroke="#2f5f8f" stroke-width="2" marker-end="url(#rag-arrow)"/>
-    <path class="flow-spark" aria-hidden="true" d="M320 331 V352" stroke="#2f5f8f" fill="none"/>
-  <rect x="82" y="356" width="476" height="58" rx="9" fill="#f3e4de" stroke="#a4442f"/>
-  <text x="320" y="380" font-size="17" font-weight="700">5. Mô hình trả lời</text>
-  <text x="320" y="399" font-size="14">Có thể kèm trích dẫn nguồn</text>
-</g>
+<svg class="fd" viewBox="0 0 880 457" role="img" aria-label="Luồng RAG: hỏi, tìm kiếm ngữ nghĩa, lấy tài liệu, đưa vào context, trả lời có thể trích dẫn">
+<defs><marker id="fd-13-1-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-1-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-1-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-1-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-13-1-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 79 L440 107" marker-end="url(#fd-13-1-core)"/><path class="flow-spark" d="M440 79 L440 107" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 166 L440 194" marker-end="url(#fd-13-1-core)"/><path class="flow-spark" d="M440 166 L440 194" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 253 L440 281" marker-end="url(#fd-13-1-core)"/><path class="flow-spark" d="M440 253 L440 281" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 340 L440 368" marker-end="url(#fd-13-1-core)"/><path class="flow-spark" d="M440 340 L440 368" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-card fd-neutral"><rect x="200" y="20" width="480" height="59" rx="12"/><text class="fd-title" x="440" y="54.5">1. Câu hỏi người dùng</text></g>
+<g class="fd-card fd-core"><rect x="200" y="107" width="480" height="59" rx="12"/><text class="fd-title" x="440" y="131.5">2. Tìm kiếm ngữ nghĩa</text><text class="fd-sub" x="440" y="151.5">Embedding trong kho tài liệu nội bộ</text></g>
+<g class="fd-card fd-core"><rect x="200" y="194" width="480" height="59" rx="12"/><text class="fd-title" x="440" y="228.5">3. Lấy các đoạn liên quan nhất</text></g>
+<g class="fd-card fd-core"><rect x="200" y="281" width="480" height="59" rx="12"/><text class="fd-title" x="440" y="305.5">4. Đưa tài liệu vào ngữ cảnh</text><text class="fd-sub" x="440" y="325.5">Yêu cầu mô hình dựa trên dữ liệu đã lấy</text></g>
+<g class="fd-card fd-data"><rect x="200" y="368" width="480" height="59" rx="12"/><text class="fd-title" x="440" y="392.5">5. Mô hình trả lời</text><text class="fd-sub" x="440" y="412.5">Có thể kèm trích dẫn nguồn</text></g>
 </svg>
   </div>
 <figcaption>RAG tìm và đưa tài liệu vào ngữ cảnh trước khi mô hình trả lời.</figcaption>

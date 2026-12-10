@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 10: Đánh giá chất lượng output AI</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -36,34 +36,15 @@ viết ra nó.
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Cổng review: code AI-generated phải qua checklist trước khi merge, nếu fail thì quay lại sửa">
-<svg viewBox="0 0 700 120" role="img" aria-label="Cổng review: code AI-generated phải qua checklist trước khi merge, nếu fail thì quay lại sửa">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
-    <rect x="10" y="35" width="150" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="85" y="65" text-anchor="middle">Code AI-generated</text>
-
-    <path d="M165 60 L195 60" stroke="#a4442f" stroke-width="2" marker-end="url(#rv1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M165 60 L195 60" stroke="#a4442f" fill="none"/>
-
-    <rect x="200" y="35" width="170" height="50" rx="6" fill="#fbeaea" stroke="#a4442f"/>
-    <text x="285" y="65" text-anchor="middle" font-weight="700">Checklist 6 mục</text>
-
-    <path d="M375 60 L405 60" stroke="#a4442f" stroke-width="2" marker-end="url(#rv1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M375 60 L405 60" stroke="#a4442f" fill="none"/>
-    <text x="390" y="50" font-size="10.5" fill="#6b6b6b">Pass</text>
-
-    <rect x="410" y="35" width="140" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="480" y="65" text-anchor="middle">Merge</text>
-
-    <path d="M285 85 C 285 105, 550 105, 550 85" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#rv1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M285 85 C 285 105, 550 105, 550 85" stroke="#6b6b6b" fill="none"/>
-    <text x="420" y="115" text-anchor="middle" font-size="10.5" fill="#6b6b6b">Fail → quay lại sửa, review lại từ đầu</text>
-
-    <defs>
-      <marker id="rv1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 188" role="img" aria-label="Cổng review: code AI-generated phải qua checklist trước khi merge, nếu fail thì quay lại sửa">
+<defs><marker id="fd-10-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-10-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-10-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-10-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-10-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M282 62 L314 62" marker-end="url(#fd-10-0-core)"/><path class="flow-spark" d="M282 62 L314 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M566 62 L598 62" marker-end="url(#fd-10-0-core)"/><path class="flow-spark" d="M566 62 L598 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-neutral fd-feedback"><path class="fd-line" d="M724 98 V131 Q724 145 710 145 H170 Q156 145 156 131 V98" marker-end="url(#fd-10-0-neutral)"/><path class="flow-spark" d="M724 98 V131 Q724 145 710 145 H170 Q156 145 156 131 V98" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="156" y="67">Code từ AI</text></g>
+<g class="fd-card fd-human"><rect x="314.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="440" y="67">Checklist 6 mục</text></g>
+<g class="fd-card fd-data"><rect x="598.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="724" y="57">Merge</text><text class="fd-sub" x="724" y="77">Chỉ khi Pass</text></g>
+<text class="fd-note" x="440.0" y="170" text-anchor="middle">Nếu Fail: quay lại sửa rồi review từ đầu</text>
 </svg>
   </div>
 <figcaption>Checklist không phải bước "cho có" — code chỉ merge khi qua đủ 6 mục, không có ngoại lệ vì

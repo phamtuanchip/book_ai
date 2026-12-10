@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 15: Agent trong công việc phi lập trình</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -36,38 +36,17 @@ tóm tắt lý do, KHÔNG tự ý approve."</code></pre>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ quyết định của agent xử lý yêu cầu nghỉ phép">
-<svg viewBox="0 0 700 220" role="img" aria-label="Sơ đồ quyết định của agent xử lý yêu cầu nghỉ phép">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
-    <rect x="270" y="10" width="160" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="350" y="36" text-anchor="middle">Nhận yêu cầu nghỉ phép</text>
-
-    <path d="M350 52 L350 75" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#lv1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M350 52 L350 75" stroke="#6b6b6b" fill="none"/>
-
-    <rect x="235" y="78" width="230" height="45" rx="6" fill="#fbeaea" stroke="#a4442f"/>
-    <text x="350" y="98" text-anchor="middle" font-weight="700" font-size="11.5">Đủ ngày phép VÀ không vi phạm</text>
-    <text x="350" y="113" text-anchor="middle" font-size="11.5">chính sách?</text>
-
-    <path d="M235 100 L110 100 L110 140" stroke="#a4442f" stroke-width="1.5" fill="none" marker-end="url(#lv1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M235 100 L110 100 L110 140" stroke="#a4442f" fill="none"/>
-    <text x="150" y="93" font-size="11" fill="#6b6b6b">Có</text>
-    <rect x="30" y="143" width="160" height="42" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="110" y="169" text-anchor="middle" font-size="11.5">approve_request</text>
-    <text x="110" y="200" text-anchor="middle" font-size="10.5" fill="#6b6b6b">(agent tự làm)</text>
-
-    <path d="M465 100 L590 100 L590 140" stroke="#a4442f" stroke-width="1.5" fill="none" marker-end="url(#lv1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M465 100 L590 100 L590 140" stroke="#a4442f" fill="none"/>
-    <text x="550" y="93" font-size="11" fill="#6b6b6b">Không</text>
-    <rect x="510" y="143" width="160" height="42" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="590" y="169" text-anchor="middle" font-size="11.5">notify_manager</text>
-    <text x="590" y="200" text-anchor="middle" font-size="10.5" fill="#6b6b6b">(con người quyết định)</text>
-
-    <defs>
-      <marker id="lv1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#6b6b6b"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 297" role="img" aria-label="Sơ đồ quyết định của agent xử lý yêu cầu nghỉ phép">
+<defs><marker id="fd-15-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-15-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-15-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-15-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-15-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 75 L440 106" marker-end="url(#fd-15-0-core)"/><path class="flow-spark" d="M440 75 L440 106" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M440 157 V172 Q440 184 428 184 H254 Q242 184 242 196 V223" marker-end="url(#fd-15-0-data)"/><path class="flow-spark" d="M440 157 V172 Q440 184 428 184 H254 Q242 184 242 196 V223" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-human fd-route"><path class="fd-line" d="M440 157 V172 Q440 184 452 184 H626 Q638 184 638 196 V223" marker-end="url(#fd-15-0-human)"/><path class="flow-spark" d="M440 157 V172 Q440 184 452 184 H626 Q638 184 638 196 V223" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-card fd-neutral"><rect x="260" y="24" width="360" height="51" rx="12"/><text class="fd-title" x="440" y="54.5">Nhận yêu cầu nghỉ phép</text></g>
+<g class="fd-card fd-human"><rect x="260" y="106" width="360" height="51" rx="12"/><text class="fd-title" x="440" y="136.5">Đủ ngày phép và đúng chính sách?</text></g>
+<g class="fd-card fd-data"><rect x="102" y="223" width="280" height="55" rx="12"/><text class="fd-title" x="242" y="245.5">approve_request</text><text class="fd-sub" x="242" y="265.5">Agent tự phê duyệt</text></g>
+<g class="fd-card fd-human"><rect x="498" y="223" width="280" height="55" rx="12"/><text class="fd-title" x="638" y="245.5">notify_manager</text><text class="fd-sub" x="638" y="265.5">Quản lý quyết định</text></g>
+<text class="fd-branch" x="277.0" y="210" text-anchor="middle">Có</text>
+<text class="fd-branch" x="673.0" y="210" text-anchor="middle">Không</text>
 </svg>
   </div>
 <figcaption>Ranh giới rõ ràng giữa "agent tự xử lý" và "chuyển cho con người" — đúng nguyên tắc guardrail

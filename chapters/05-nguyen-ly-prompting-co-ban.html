@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 5: Nguyên lý prompting cơ bản</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -90,37 +90,17 @@ tế luôn là một vòng lặp:</p>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng lặp viết prompt, xem output, tinh chỉnh">
-<svg viewBox="0 0 700 120" role="img" aria-label="Vòng lặp viết prompt, xem output, tinh chỉnh">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
-    <rect x="10" y="35" width="150" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="85" y="65" text-anchor="middle">Viết prompt</text>
-
-    <path d="M165 60 L200 60" stroke="#a4442f" stroke-width="2" marker-end="url(#a3)"/>
-    <path class="flow-spark" aria-hidden="true" d="M165 60 L200 60" stroke="#a4442f" fill="none"/>
-
-    <rect x="205" y="35" width="150" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="280" y="65" text-anchor="middle">Xem output</text>
-
-    <path d="M360 60 L395 60" stroke="#a4442f" stroke-width="2" marker-end="url(#a3)"/>
-    <path class="flow-spark" aria-hidden="true" d="M360 60 L395 60" stroke="#a4442f" fill="none"/>
-
-    <rect x="400" y="35" width="150" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="475" y="65" text-anchor="middle">Chỉ ra chỗ sai/thiếu</text>
-
-    <path d="M555 60 L590 60" stroke="#a4442f" stroke-width="2" marker-end="url(#a3)"/>
-    <path class="flow-spark" aria-hidden="true" d="M555 60 L590 60" stroke="#a4442f" fill="none"/>
-
-    <rect x="595" y="35" width="95" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="642" y="65" text-anchor="middle">Tinh chỉnh</text>
-
-    <path d="M642 85 C 642 110, 85 110, 85 85" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#a3)"/>
-    <path class="flow-spark" aria-hidden="true" d="M642 85 C 642 110, 85 110, 85 85" stroke="#6b6b6b" fill="none"/>
-    <defs>
-      <marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 188" role="img" aria-label="Vòng lặp viết prompt, xem output, tinh chỉnh">
+<defs><marker id="fd-05-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-05-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-05-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-05-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-05-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M211 62 L243 62" marker-end="url(#fd-05-0-core)"/><path class="flow-spark" d="M211 62 L243 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M424 62 L456 62" marker-end="url(#fd-05-0-core)"/><path class="flow-spark" d="M424 62 L456 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M637 62 L669 62" marker-end="url(#fd-05-0-core)"/><path class="flow-spark" d="M637 62 L669 62" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-neutral fd-feedback"><path class="fd-line" d="M759.5 98 V131 Q759.5 145 745.5 145 H134.5 Q120.5 145 120.5 131 V98" marker-end="url(#fd-05-0-neutral)"/><path class="flow-spark" d="M759.5 98 V131 Q759.5 145 745.5 145 H134.5 Q120.5 145 120.5 131 V98" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="120.5" y="67">Viết prompt</text></g>
+<g class="fd-card fd-core"><rect x="243.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="333.5" y="67">Xem đầu ra</text></g>
+<g class="fd-card fd-core"><rect x="456.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="546.5" y="67">Chỉ ra chỗ sai / thiếu</text></g>
+<g class="fd-card fd-data"><rect x="669.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="759.5" y="67">Tinh chỉnh</text></g>
+<text class="fd-note" x="440.0" y="170" text-anchor="middle">Lặp lại với prompt đã chỉnh</text>
 </svg>
   </div>
 <figcaption>Prompting hiệu quả là một vòng lặp ngắn, không phải viết một lần rồi chấp nhận kết quả.</figcaption>

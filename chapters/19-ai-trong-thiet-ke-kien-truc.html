@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 19: AI trong thiết kế &amp; kiến trúc</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -35,60 +35,32 @@ ràng buộc thời gian của bạn — vẫn là việc của kiến trúc sư
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Ba hướng kiến trúc cho hệ thống thông báo: đồng bộ qua API, hàng đợi message queue, event-driven pub/sub">
-<svg viewBox="0 0 700 190" role="img" aria-label="Ba hướng kiến trúc cho hệ thống thông báo: đồng bộ qua API, hàng đợi message queue, event-driven pub/sub">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
-    <text x="115" y="20" text-anchor="middle" font-weight="700">A. Đồng bộ qua API</text>
-    <rect x="20" y="35" width="70" height="35" rx="5" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="55" y="57" text-anchor="middle" font-size="10.5">App</text>
-    <path d="M90 52 L135 52" stroke="#a4442f" stroke-width="1.3" marker-end="url(#ar1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M90 52 L135 52" stroke="#a4442f" fill="none"/>
-    <rect x="140" y="35" width="70" height="35" rx="5" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="175" y="57" text-anchor="middle" font-size="10.5">Notify API</text>
-    <text x="115" y="90" text-anchor="middle" font-size="10.5" fill="#6b6b6b">Đơn giản, nhưng App</text>
-    <text x="115" y="104" text-anchor="middle" font-size="10.5" fill="#6b6b6b">chờ Notify phản hồi</text>
-
-    <line x1="240" y1="10" x2="240" y2="180" stroke="#e2ddd3"/>
-
-    <text x="355" y="20" text-anchor="middle" font-weight="700">B. Message queue</text>
-    <rect x="260" y="35" width="65" height="35" rx="5" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="292" y="57" text-anchor="middle" font-size="10.5">App</text>
-    <path d="M325 52 L365 52" stroke="#a4442f" stroke-width="1.3" marker-end="url(#ar1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M325 52 L365 52" stroke="#a4442f" fill="none"/>
-    <rect x="370" y="35" width="60" height="35" rx="5" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="400" y="57" text-anchor="middle" font-size="10.5">Queue</text>
-    <path d="M400 70 L400 90" stroke="#a4442f" stroke-width="1.3" marker-end="url(#ar1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M400 70 L400 90" stroke="#a4442f" fill="none"/>
-    <rect x="365" y="93" width="70" height="35" rx="5" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="400" y="115" text-anchor="middle" font-size="10.5">Notify worker</text>
-    <text x="355" y="150" text-anchor="middle" font-size="10.5" fill="#6b6b6b">App không chờ — tách rời,</text>
-    <text x="355" y="164" text-anchor="middle" font-size="10.5" fill="#6b6b6b">chịu tải tốt hơn</text>
-
-    <line x1="470" y1="10" x2="470" y2="180" stroke="#e2ddd3"/>
-
-    <text x="590" y="20" text-anchor="middle" font-weight="700">C. Event-driven pub/sub</text>
-    <rect x="495" y="35" width="60" height="35" rx="5" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="525" y="57" text-anchor="middle" font-size="10.5">App</text>
-    <path d="M555 52 L590 52" stroke="#a4442f" stroke-width="1.3" marker-end="url(#ar1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M555 52 L590 52" stroke="#a4442f" fill="none"/>
-    <rect x="595" y="35" width="65" height="35" rx="5" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="627" y="57" text-anchor="middle" font-size="10.5">Event bus</text>
-    <path d="M615 70 L580 90" stroke="#a4442f" stroke-width="1.2" marker-end="url(#ar1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M615 70 L580 90" stroke="#a4442f" fill="none"/>
-    <path d="M640 70 L670 90" stroke="#a4442f" stroke-width="1.2" marker-end="url(#ar1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M640 70 L670 90" stroke="#a4442f" fill="none"/>
-    <rect x="540" y="93" width="70" height="32" rx="5" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="575" y="113" text-anchor="middle" font-size="10">Notify</text>
-    <rect x="635" y="93" width="60" height="32" rx="5" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="665" y="113" text-anchor="middle" font-size="10">Khác...</text>
-    <text x="590" y="150" text-anchor="middle" font-size="10.5" fill="#6b6b6b">Nhiều consumer độc lập,</text>
-    <text x="590" y="164" text-anchor="middle" font-size="10.5" fill="#6b6b6b">phức tạp nhất để vận hành</text>
-
-    <defs>
-      <marker id="ar1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 432" role="img" aria-label="Ba hướng kiến trúc cho hệ thống thông báo: đồng bộ qua API, hàng đợi message queue, event-driven pub/sub">
+<defs><marker id="fd-19-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-19-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-19-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-19-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-19-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<rect class="fd-panel" x="16" y="14" width="848" height="124" rx="17"/>
+<rect class="fd-panel" x="16" y="151" width="848" height="124" rx="17"/>
+<rect class="fd-panel" x="16" y="288" width="848" height="124" rx="17"/>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M591.5 75 L615.5 75" marker-end="url(#fd-19-0-core)"/><path class="flow-spark" d="M591.5 75 L615.5 75" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M508.333 212 L532.333 212" marker-end="url(#fd-19-0-core)"/><path class="flow-spark" d="M508.333 212 L532.333 212" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M674.667 212 L698.667 212" marker-end="url(#fd-19-0-core)"/><path class="flow-spark" d="M674.667 212 L698.667 212" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M472 350 L505 350" marker-end="url(#fd-19-0-core)"/><path class="flow-spark" d="M472 350 L505 350" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M617 350 L645 350 L645 321.5 L690 321.5" marker-end="url(#fd-19-0-data)"/><path class="flow-spark" d="M617 350 L645 350 L645 321.5 L690 321.5" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M617 350 L645 350 L645 379.5 L690 379.5" marker-end="url(#fd-19-0-data)"/><path class="flow-spark" d="M617 350 L645 350 L645 379.5 L690 379.5" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-card fd-neutral"><rect x="366.0" y="48" width="225.5" height="54" rx="12"/><text class="fd-title" x="478.75" y="80">App</text></g>
+<g class="fd-card fd-data"><rect x="615.5" y="48" width="225.5" height="54" rx="12"/><text class="fd-title" x="728.25" y="80">Notify API</text></g>
+<g class="fd-card fd-neutral"><rect x="366.0" y="185" width="142.33333333333334" height="54" rx="12"/><text class="fd-title" x="437.167" y="217">App</text></g>
+<g class="fd-card fd-data"><rect x="532.3333333333334" y="185" width="142.33333333333334" height="54" rx="12"/><text class="fd-title" x="603.5" y="217">Queue</text></g>
+<g class="fd-card fd-data"><rect x="698.6666666666667" y="185" width="142.33333333333334" height="54" rx="12"/><text class="fd-title" x="769.833" y="217">Notify worker</text></g>
+<g class="fd-card fd-neutral"><rect x="366" y="325" width="106" height="50" rx="12"/><text class="fd-title" x="419" y="355">App</text></g>
+<g class="fd-card fd-data"><rect x="505" y="325" width="112" height="50" rx="12"/><text class="fd-title" x="561" y="355">Event bus</text></g>
+<g class="fd-card fd-core"><rect x="690" y="302" width="150" height="39" rx="12"/><text class="fd-title" x="765" y="326.5">Notify</text></g>
+<g class="fd-card fd-core"><rect x="690" y="360" width="150" height="39" rx="12"/><text class="fd-title" x="765" y="384.5">Consumer khác</text></g>
+<text class="fd-eyebrow" x="36" y="43" text-anchor="start">A · GỌI API ĐỒNG BỘ</text>
+<text class="fd-note" x="36" y="108" text-anchor="start">Đơn giản; App chờ phản hồi.</text>
+<text class="fd-eyebrow" x="36" y="180" text-anchor="start">B · MESSAGE QUEUE</text>
+<text class="fd-note" x="36" y="245" text-anchor="start">App không chờ; các phần tách rời.</text>
+<text class="fd-eyebrow" x="36" y="317" text-anchor="start">C · EVENT-DRIVEN PUB/SUB</text>
+<text class="fd-note" x="36" y="382" text-anchor="start">Nhiều consumer độc lập; khó vận hành hơn.</text>
 </svg>
   </div>
 <figcaption>Ba hướng AI đề xuất cho ví dụ hệ thống thông báo ở trên — quyết định chọn hướng nào vẫn thuộc

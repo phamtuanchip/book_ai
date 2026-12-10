@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 2: Mô hình ngôn ngữ lớn (LLM) hoạt động thế nào</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -27,32 +27,15 @@ lần để tạo ra cả một đoạn trả lời.</p>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ vòng lặp dự đoán token tiếp theo">
-<svg viewBox="0 0 700 150" role="img" aria-label="Sơ đồ vòng lặp dự đoán token tiếp theo">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
-    <rect x="10" y="55" width="230" height="40" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="125" y="80" text-anchor="middle">"Hôm nay trời rất</text>
-
-    <path d="M245 75 L295 75" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow)"/>
-    <path class="flow-spark" aria-hidden="true" d="M245 75 L295 75" stroke="#a4442f" fill="none"/>
-
-    <rect x="300" y="55" width="120" height="40" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="360" y="80" text-anchor="middle">mô hình</text>
-
-    <path d="M425 75 L475 75" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow)"/>
-    <path class="flow-spark" aria-hidden="true" d="M425 75 L475 75" stroke="#a4442f" fill="none"/>
-
-    <rect x="480" y="55" width="90" height="40" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="525" y="80" text-anchor="middle">"đẹp"</text>
-
-    <path d="M525 95 C 525 130, 130 130, 130 95" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
-    <path class="flow-spark" aria-hidden="true" d="M525 95 C 525 130, 130 130, 130 95" stroke="#6b6b6b" fill="none"/>
-    <text x="330" y="140" text-anchor="middle" fill="#6b6b6b">ghép "đẹp" vào chuỗi, lặp lại để sinh token tiếp theo</text>
-    <defs>
-      <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 186" role="img" aria-label="Sơ đồ vòng lặp dự đoán token tiếp theo">
+<defs><marker id="fd-02-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M282 62 L314 62" marker-end="url(#fd-02-0-core)"/><path class="flow-spark" d="M282 62 L314 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M566 62 L598 62" marker-end="url(#fd-02-0-core)"/><path class="flow-spark" d="M566 62 L598 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-neutral fd-feedback"><path class="fd-line" d="M724 98 V130 Q724 144 710 144 H170 Q156 144 156 130 V98" marker-end="url(#fd-02-0-neutral)"/><path class="flow-spark" d="M724 98 V130 Q724 144 710 144 H170 Q156 144 156 130 V98" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="156" y="67">“Hôm nay trời rất</text></g>
+<g class="fd-card fd-core"><rect x="314.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="440" y="67">Mô hình</text></g>
+<g class="fd-card fd-data"><rect x="598.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="724" y="67">“đẹp”</text></g>
+<text class="fd-note" x="440.0" y="169" text-anchor="middle">Ghép token vào đầu vào và dự đoán tiếp</text>
 </svg>
   </div>
 <figcaption>Mỗi lần chỉ đoán một token, rồi ghép vào chuỗi đầu vào để đoán token kế tiếp.</figcaption>
@@ -76,35 +59,13 @@ quả của một chuỗi giai đoạn, mỗi giai đoạn dạy mô hình một
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Ba giai đoạn huấn luyện LLM: pretraining, fine-tuning, RLHF">
-<svg viewBox="0 0 700 130" role="img" aria-label="Ba giai đoạn huấn luyện LLM: pretraining, fine-tuning, RLHF">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#232323">
-    <rect x="10" y="30" width="205" height="60" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="112" y="55" text-anchor="middle" font-weight="700">1. Pretraining</text>
-    <text x="112" y="74" text-anchor="middle" font-size="11">Học ngôn ngữ &amp; kiến thức</text>
-    <text x="112" y="88" text-anchor="middle" font-size="11">từ kho văn bản khổng lồ</text>
-
-    <path d="M220 60 L245 60" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow2)"/>
-    <path class="flow-spark" aria-hidden="true" d="M220 60 L245 60" stroke="#a4442f" fill="none"/>
-
-    <rect x="250" y="30" width="205" height="60" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="352" y="55" text-anchor="middle" font-weight="700">2. Fine-tuning</text>
-    <text x="352" y="74" text-anchor="middle" font-size="11">Dạy "làm theo hướng dẫn"</text>
-    <text x="352" y="88" text-anchor="middle" font-size="11">bằng ví dụ do con người viết</text>
-
-    <path d="M460 60 L485 60" stroke="#a4442f" stroke-width="2" marker-end="url(#arrow2)"/>
-    <path class="flow-spark" aria-hidden="true" d="M460 60 L485 60" stroke="#a4442f" fill="none"/>
-
-    <rect x="490" y="30" width="205" height="60" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="592" y="55" text-anchor="middle" font-weight="700">3. RLHF / alignment</text>
-    <text x="592" y="74" text-anchor="middle" font-size="11">Tinh chỉnh theo phản hồi</text>
-    <text x="592" y="88" text-anchor="middle" font-size="11">con người: hữu ích &amp; an toàn</text>
-
-    <defs>
-      <marker id="arrow2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 150" role="img" aria-label="Ba giai đoạn huấn luyện LLM: pretraining, fine-tuning, RLHF">
+<defs><marker id="fd-02-1-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-1-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-1-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-1-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-02-1-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M282 75 L314 75" marker-end="url(#fd-02-1-core)"/><path class="flow-spark" d="M282 75 L314 75" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M566 75 L598 75" marker-end="url(#fd-02-1-core)"/><path class="flow-spark" d="M566 75 L598 75" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="32" width="252.0" height="86" rx="12"/><text class="fd-title" x="156" y="60">1. Pretraining</text><text class="fd-sub" x="156" y="80">Học ngôn ngữ và kiến thức</text><text class="fd-sub" x="156" y="100">từ kho văn bản lớn</text></g>
+<g class="fd-card fd-core"><rect x="314.0" y="32" width="252.0" height="86" rx="12"/><text class="fd-title" x="440" y="60">2. Fine-tuning</text><text class="fd-sub" x="440" y="80">Học làm theo hướng dẫn</text><text class="fd-sub" x="440" y="100">qua ví dụ của con người</text></g>
+<g class="fd-card fd-human"><rect x="598.0" y="32" width="252.0" height="86" rx="12"/><text class="fd-title" x="724" y="60">3. RLHF / Alignment</text><text class="fd-sub" x="724" y="80">Tinh chỉnh qua phản hồi</text><text class="fd-sub" x="724" y="100">để hữu ích và an toàn</text></g>
 </svg>
   </div>
 <figcaption>Ba giai đoạn chính biến một "cỗ máy đoán token" thành trợ lý hữu ích và an toàn.</figcaption>

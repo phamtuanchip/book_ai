@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 22: Kiến trúc Agentic AI cho SDLC</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -24,92 +24,35 @@ có nhiều thành phần AI phối hợp, chứ không phải một chuỗi cô
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Kiến trúc agentic SDLC: orchestrator điều phối các agent Planner, Coder, Reviewer, Tester, Deploy, dùng chung Knowledge Base, có cổng phê duyệt con người và tầng audit log">
-<svg viewBox="0 0 760 460" role="img" aria-label="Kiến trúc agentic SDLC: orchestrator điều phối các agent Planner, Coder, Reviewer, Tester, Deploy, dùng chung Knowledge Base, có cổng phê duyệt con người và tầng audit log">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
-
-    <!-- Orchestrator -->
-    <rect x="290" y="10" width="180" height="50" rx="6" fill="#a4442f" stroke="#7a3223"/>
-    <text x="380" y="40" text-anchor="middle" fill="#fff" font-weight="700">Orchestrator</text>
-
-    <!-- five stage agents -->
-    <rect x="10" y="110" width="130" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="75" y="133" text-anchor="middle" font-weight="700">Planner</text>
-    <text x="75" y="150" text-anchor="middle" font-size="10.5">agent (Ch.18)</text>
-
-    <rect x="160" y="110" width="130" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="225" y="133" text-anchor="middle" font-weight="700">Coder</text>
-    <text x="225" y="150" text-anchor="middle" font-size="10.5">agent (Ch.20)</text>
-
-    <rect x="310" y="110" width="130" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="375" y="133" text-anchor="middle" font-weight="700">Reviewer</text>
-    <text x="375" y="150" text-anchor="middle" font-size="10.5">agent (Ch.20)</text>
-
-    <rect x="460" y="110" width="130" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="525" y="133" text-anchor="middle" font-weight="700">Tester</text>
-    <text x="525" y="150" text-anchor="middle" font-size="10.5">agent (Ch.20)</text>
-
-    <rect x="610" y="110" width="130" height="55" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="675" y="133" text-anchor="middle" font-weight="700">Deploy / Ops</text>
-    <text x="675" y="150" text-anchor="middle" font-size="10.5">agent (Ch.21)</text>
-
-    <!-- orchestrator to agents -->
-    <path d="M340 60 L75 108" stroke="#a4442f" stroke-width="1.3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M340 60 L75 108" stroke="#a4442f" fill="none"/>
-    <path d="M360 60 L225 108" stroke="#a4442f" stroke-width="1.3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M360 60 L225 108" stroke="#a4442f" fill="none"/>
-    <path d="M380 60 L375 108" stroke="#a4442f" stroke-width="1.3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M380 60 L375 108" stroke="#a4442f" fill="none"/>
-    <path d="M400 60 L525 108" stroke="#a4442f" stroke-width="1.3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M400 60 L525 108" stroke="#a4442f" fill="none"/>
-    <path d="M420 60 L675 108" stroke="#a4442f" stroke-width="1.3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M420 60 L675 108" stroke="#a4442f" fill="none"/>
-
-    <!-- pipeline order arrows -->
-    <path d="M140 137 L158 137" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#a10)"/>
-    <path class="flow-spark" aria-hidden="true" d="M140 137 L158 137" stroke="#6b6b6b" fill="none"/>
-    <path d="M290 137 L308 137" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#a10)"/>
-    <path class="flow-spark" aria-hidden="true" d="M290 137 L308 137" stroke="#6b6b6b" fill="none"/>
-    <path d="M440 137 L458 137" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#a10)"/>
-    <path class="flow-spark" aria-hidden="true" d="M440 137 L458 137" stroke="#6b6b6b" fill="none"/>
-    <path d="M590 137 L608 137" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#a10)"/>
-    <path class="flow-spark" aria-hidden="true" d="M590 137 L608 137" stroke="#6b6b6b" fill="none"/>
-
-    <!-- Knowledge base -->
-    <rect x="150" y="220" width="460" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="380" y="240" text-anchor="middle" font-weight="700">Knowledge Base dùng chung</text>
-    <text x="380" y="256" text-anchor="middle" font-size="10.5">Codebase (RAG), ADR, runbook, quy ước team, lịch sử incident</text>
-
-    <path d="M75 165 L200 220" stroke="#3f7d3f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-    <path d="M225 165 L280 220" stroke="#3f7d3f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-    <path d="M375 165 L380 220" stroke="#3f7d3f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-    <path d="M525 165 L480 220" stroke="#3f7d3f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-    <path d="M675 165 L560 220" stroke="#3f7d3f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-
-    <!-- Human approval gates -->
-    <rect x="20" y="310" width="170" height="50" rx="6" fill="#fbeaea" stroke="#a4442f"/>
-    <text x="105" y="330" text-anchor="middle" font-weight="700" font-size="11.5">Cổng duyệt: kế hoạch</text>
-    <text x="105" y="346" text-anchor="middle" font-size="10.5">(sau Planner)</text>
-
-    <rect x="570" y="310" width="170" height="50" rx="6" fill="#fbeaea" stroke="#a4442f"/>
-    <text x="655" y="330" text-anchor="middle" font-weight="700" font-size="11.5">Cổng duyệt: deploy</text>
-    <text x="655" y="346" text-anchor="middle" font-size="10.5">(trước Deploy agent)</text>
-
-    <path d="M75 165 L105 308" stroke="#a4442f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M75 165 L105 308" stroke="#a4442f" fill="none"/>
-    <path d="M675 165 L655 308" stroke="#a4442f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M675 165 L655 308" stroke="#a4442f" fill="none"/>
-
-    <!-- Audit layer -->
-    <rect x="150" y="390" width="460" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="380" y="410" text-anchor="middle" font-weight="700" font-size="12">Tầng Audit Log &amp; Giám sát (Chương 16, 23)</text>
-    <text x="380" y="426" text-anchor="middle" font-size="10.5">Ghi lại mọi hành động của mọi agent — nền tảng cho Chương 23</text>
-
-    <defs>
-      <marker id="a10" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#6b6b6b"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 509" role="img" aria-label="Kiến trúc agentic SDLC: orchestrator điều phối các agent Planner, Coder, Reviewer, Tester, Deploy, dùng chung Knowledge Base, có cổng phê duyệt con người và tầng audit log">
+<defs><marker id="fd-22-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-22-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-22-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-22-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-22-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M348 80 C348 116 99.2 111 99.2 154" marker-end="url(#fd-22-0-core)"/><path class="flow-spark" d="M348 80 C348 116 99.2 111 99.2 154" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M394 80 C394 116 269.6 111 269.6 154" marker-end="url(#fd-22-0-core)"/><path class="flow-spark" d="M394 80 C394 116 269.6 111 269.6 154" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 80 C440 116 440 111 440 154" marker-end="url(#fd-22-0-core)"/><path class="flow-spark" d="M440 80 C440 116 440 111 440 154" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M486 80 C486 116 610.4 111 610.4 154" marker-end="url(#fd-22-0-core)"/><path class="flow-spark" d="M486 80 C486 116 610.4 111 610.4 154" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M532 80 C532 116 780.8 111 780.8 154" marker-end="url(#fd-22-0-core)"/><path class="flow-spark" d="M532 80 C532 116 780.8 111 780.8 154" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-neutral fd-route"><path class="fd-line" d="M168.4 187 L200.4 187" marker-end="url(#fd-22-0-neutral)"/><path class="flow-spark" d="M168.4 187 L200.4 187" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-edge fd-neutral fd-route"><path class="fd-line" d="M338.8 187 L370.8 187" marker-end="url(#fd-22-0-neutral)"/><path class="flow-spark" d="M338.8 187 L370.8 187" aria-hidden="true" style="--delay:-0.72s"/></g>
+<g class="fd-edge fd-neutral fd-route"><path class="fd-line" d="M509.2 187 L541.2 187" marker-end="url(#fd-22-0-neutral)"/><path class="flow-spark" d="M509.2 187 L541.2 187" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-neutral fd-route"><path class="fd-line" d="M679.6 187 L711.6 187" marker-end="url(#fd-22-0-neutral)"/><path class="flow-spark" d="M679.6 187 L711.6 187" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-data fd-reference"><path class="fd-line" d="M99.2 220 C99.2 254 230 257 230 291"/><path class="flow-spark" d="M99.2 220 C99.2 254 230 257 230 291" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-data fd-reference"><path class="fd-line" d="M269.6 220 C269.6 254 335 257 335 291"/><path class="flow-spark" d="M269.6 220 C269.6 254 335 257 335 291" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-data fd-reference"><path class="fd-line" d="M440 220 C440 254 440 257 440 291"/><path class="flow-spark" d="M440 220 C440 254 440 257 440 291" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-data fd-reference"><path class="fd-line" d="M610.4 220 C610.4 254 545 257 545 291"/><path class="flow-spark" d="M610.4 220 C610.4 254 545 257 545 291" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-edge fd-data fd-reference"><path class="fd-line" d="M780.8 220 C780.8 254 650 257 650 291"/><path class="flow-spark" d="M780.8 220 C780.8 254 650 257 650 291" aria-hidden="true" style="--delay:-0.72s"/></g>
+<g class="fd-edge fd-human fd-route"><path class="fd-line" d="M51 220 L51 383" marker-end="url(#fd-22-0-human)"/><path class="flow-spark" d="M51 220 L51 383" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-human fd-route"><path class="fd-line" d="M830 383 L830 220" marker-end="url(#fd-22-0-human)"/><path class="flow-spark" d="M830 383 L830 220" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-card fd-core"><rect x="310" y="23" width="260" height="57" rx="12"/><text class="fd-title" x="440" y="56.5">Orchestrator</text></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="154" width="138.4" height="66" rx="12"/><text class="fd-title" x="99.2" y="182">Planner</text><text class="fd-sub" x="99.2" y="202">Ch. 18</text></g>
+<g class="fd-card fd-core"><rect x="200.4" y="154" width="138.4" height="66" rx="12"/><text class="fd-title" x="269.6" y="182">Coder</text><text class="fd-sub" x="269.6" y="202">Ch. 20</text></g>
+<g class="fd-card fd-core"><rect x="370.8" y="154" width="138.4" height="66" rx="12"/><text class="fd-title" x="440" y="182">Reviewer</text><text class="fd-sub" x="440" y="202">Ch. 20</text></g>
+<g class="fd-card fd-core"><rect x="541.2" y="154" width="138.4" height="66" rx="12"/><text class="fd-title" x="610.4" y="182">Tester</text><text class="fd-sub" x="610.4" y="202">Ch. 20</text></g>
+<g class="fd-card fd-core"><rect x="711.6" y="154" width="138.4" height="66" rx="12"/><text class="fd-title" x="780.8" y="182">Deploy / Ops</text><text class="fd-sub" x="780.8" y="202">Ch. 21</text></g>
+<g class="fd-card fd-data"><rect x="202" y="291" width="476" height="64" rx="12"/><text class="fd-title" x="440" y="318">Knowledge Base dùng chung</text><text class="fd-sub" x="440" y="338">Codebase (RAG), ADR, runbook, quy ước, incident</text></g>
+<g class="fd-card fd-human"><rect x="30" y="383" width="320" height="59" rx="12"/><text class="fd-title" x="190" y="407.5">Người duyệt kế hoạch</text><text class="fd-sub" x="190" y="427.5">Sau Planner</text></g>
+<g class="fd-card fd-human"><rect x="530" y="383" width="320" height="59" rx="12"/><text class="fd-title" x="690" y="407.5">Người duyệt triển khai</text><text class="fd-sub" x="690" y="427.5">Trước Deploy / Ops</text></g>
+<g class="fd-card fd-neutral"><rect x="140" y="462" width="600" height="37" rx="12"/><text class="fd-title" x="440" y="485.5">Audit Log &amp; Giám sát · Ghi hành động của tất cả agent</text></g>
+<text class="fd-eyebrow" x="31" y="112" text-anchor="start">ĐIỀU PHỐI AGENT</text>
 </svg>
   </div>
 <figcaption>Kiến trúc tham chiếu: Orchestrator điều phối 5 agent chuyên biệt theo từng giai đoạn SDLC, dùng

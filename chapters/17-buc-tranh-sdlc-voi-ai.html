@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 17: Bức tranh SDLC với AI</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -24,86 +24,23 @@ AI SDLC cho cả team, không chỉ dùng từng công cụ riêng lẻ.</p>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng đời SDLC với các điểm AI can thiệp ở từng giai đoạn">
-<svg viewBox="0 0 760 220" role="img" aria-label="Vòng đời SDLC với các điểm AI can thiệp ở từng giai đoạn">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
-    <!-- stages -->
-    <g>
-      <rect x="10" y="20" width="95" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="57" y="45" text-anchor="middle">Ý tưởng /</text>
-      <text x="57" y="58" text-anchor="middle">Requirement</text>
-    </g>
-    <g>
-      <rect x="120" y="20" width="95" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="167" y="45" text-anchor="middle">Thiết kế /</text>
-      <text x="167" y="58" text-anchor="middle">Kiến trúc</text>
-    </g>
-    <g>
-      <rect x="230" y="20" width="95" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="277" y="45" text-anchor="middle">Code</text>
-    </g>
-    <g>
-      <rect x="340" y="20" width="95" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="387" y="45" text-anchor="middle">Test</text>
-    </g>
-    <g>
-      <rect x="450" y="20" width="95" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="497" y="45" text-anchor="middle">Review</text>
-    </g>
-    <g>
-      <rect x="560" y="20" width="95" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="607" y="45" text-anchor="middle">Deploy</text>
-    </g>
-    <g>
-      <rect x="670" y="20" width="85" height="42" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-      <text x="712" y="38" text-anchor="middle">Vận hành /</text>
-      <text x="712" y="51" text-anchor="middle">Bảo trì</text>
-    </g>
-
-    <path d="M105 41 L118 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M105 41 L118 41" stroke="#a4442f" fill="none"/>
-    <path d="M215 41 L228 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M215 41 L228 41" stroke="#a4442f" fill="none"/>
-    <path d="M325 41 L338 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M325 41 L338 41" stroke="#a4442f" fill="none"/>
-    <path d="M435 41 L448 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M435 41 L448 41" stroke="#a4442f" fill="none"/>
-    <path d="M545 41 L558 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M545 41 L558 41" stroke="#a4442f" fill="none"/>
-    <path d="M655 41 L668 41" stroke="#a4442f" stroke-width="1.5" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M655 41 L668 41" stroke="#a4442f" fill="none"/>
-    <path d="M712 62 C 712 110, 57 110, 57 62" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#a8)"/>
-    <path class="flow-spark" aria-hidden="true" d="M712 62 C 712 110, 57 110, 57 62" stroke="#6b6b6b" fill="none"/>
-
-    <!-- AI touchpoints -->
-    <text x="57" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Sinh user story,</text>
-    <text x="57" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">phân tích yêu cầu</text>
-
-    <text x="167" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Đề xuất kiến trúc,</text>
-    <text x="167" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">sinh ADR/tài liệu</text>
-
-    <text x="277" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Sinh code,</text>
-    <text x="277" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">refactor, giải thích</text>
-
-    <text x="387" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Sinh test case,</text>
-    <text x="387" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">test data</text>
-
-    <text x="497" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Review tự động,</text>
-    <text x="497" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">gợi ý sửa</text>
-
-    <text x="607" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Release note,</text>
-    <text x="607" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">kiểm tra pipeline</text>
-
-    <text x="712" y="130" text-anchor="middle" fill="#2f5f8f" font-size="11">Phân tích log/</text>
-    <text x="712" y="143" text-anchor="middle" fill="#2f5f8f" font-size="11">incident, đề xuất fix</text>
-
-    <text x="380" y="185" text-anchor="middle" fill="#6b6b6b" font-size="11">AI có thể can thiệp ở MỌI giai đoạn — không chỉ ở bước viết code</text>
-
-    <defs>
-      <marker id="a8" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 365" role="img" aria-label="Vòng đời SDLC với các điểm AI can thiệp ở từng giai đoạn">
+<defs><marker id="fd-17-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-17-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-17-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-17-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-17-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M211 67 L243 67" marker-end="url(#fd-17-0-core)"/><path class="flow-spark" d="M211 67 L243 67" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M424 67 L456 67" marker-end="url(#fd-17-0-core)"/><path class="flow-spark" d="M424 67 L456 67" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M637 67 L669 67" marker-end="url(#fd-17-0-core)"/><path class="flow-spark" d="M637 67 L669 67" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M598 214 L566 214" marker-end="url(#fd-17-0-core)"/><path class="flow-spark" d="M598 214 L566 214" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M314 214 L282 214" marker-end="url(#fd-17-0-core)"/><path class="flow-spark" d="M314 214 L282 214" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M759.5 104 L759.5 140 L724 140 L724 177" marker-end="url(#fd-17-0-core)"/><path class="flow-spark" d="M759.5 104 L759.5 140 L724 140 L724 177" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-edge fd-neutral fd-feedback"><path class="fd-line" d="M156 251 V291 Q156 305 142 305 H28 Q14 305 14 291 V67 H30" marker-end="url(#fd-17-0-neutral)"/><path class="flow-spark" d="M156 251 V291 Q156 305 142 305 H28 Q14 305 14 291 V67 H30" aria-hidden="true" style="--delay:-0.72s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="30" width="181.0" height="74" rx="12"/><text class="fd-title" x="120.5" y="62">01 · Yêu cầu</text><text class="fd-sub" x="120.5" y="82">User story / làm rõ</text></g>
+<g class="fd-card fd-core"><rect x="243.0" y="30" width="181.0" height="74" rx="12"/><text class="fd-title" x="333.5" y="62">02 · Thiết kế</text><text class="fd-sub" x="333.5" y="82">Kiến trúc, ADR</text></g>
+<g class="fd-card fd-core"><rect x="456.0" y="30" width="181.0" height="74" rx="12"/><text class="fd-title" x="546.5" y="62">03 · Code</text><text class="fd-sub" x="546.5" y="82">Sinh code / refactor</text></g>
+<g class="fd-card fd-core"><rect x="669.0" y="30" width="181.0" height="74" rx="12"/><text class="fd-title" x="759.5" y="62">04 · Test</text><text class="fd-sub" x="759.5" y="82">Test case / dữ liệu</text></g>
+<g class="fd-card fd-human"><rect x="598.0" y="177" width="252.0" height="74" rx="12"/><text class="fd-title" x="724" y="209">05 · Review</text><text class="fd-sub" x="724" y="229">Gợi ý sửa / kiểm tra</text></g>
+<g class="fd-card fd-core"><rect x="314.0" y="177" width="252.0" height="74" rx="12"/><text class="fd-title" x="440" y="209">06 · Deploy</text><text class="fd-sub" x="440" y="229">Release note / pipeline</text></g>
+<g class="fd-card fd-data"><rect x="30.0" y="177" width="252.0" height="74" rx="12"/><text class="fd-title" x="156" y="209">07 · Vận hành</text><text class="fd-sub" x="156" y="229">Log / incident / bảo trì</text></g>
+<text class="fd-note" x="440" y="336" text-anchor="middle">Dữ liệu vận hành quay lại vòng lập kế hoạch tiếp theo.</text>
 </svg>
   </div>
 <figcaption>Vòng đời SDLC và các điểm AI có thể can thiệp ở từng giai đoạn — chi tiết ở Chương 18-21.</figcaption>

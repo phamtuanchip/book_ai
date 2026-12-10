@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 16: Quản trị &amp; rủi ro khi dùng agent</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -61,39 +61,17 @@ cập dữ liệu khách hàng B trong cùng một phiên, kể cả khi dùng c
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Approval gate: agent đề xuất hành động rủi ro cao, con người phê duyệt trước khi thực thi">
-<svg viewBox="0 0 700 150" role="img" aria-label="Approval gate: agent đề xuất hành động rủi ro cao, con người phê duyệt trước khi thực thi">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#232323">
-    <rect x="10" y="50" width="150" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="85" y="80" text-anchor="middle">Agent đề xuất</text>
-
-    <path d="M165 75 L195 75" stroke="#a4442f" stroke-width="2" marker-end="url(#a7)"/>
-    <path class="flow-spark" aria-hidden="true" d="M165 75 L195 75" stroke="#a4442f" fill="none"/>
-
-    <rect x="200" y="50" width="170" height="50" rx="6" fill="#fbeaea" stroke="#a4442f"/>
-    <text x="285" y="70" text-anchor="middle" font-weight="700">Rủi ro cao?</text>
-    <text x="285" y="86" text-anchor="middle" font-size="11">(xem bảng cấp độ trên)</text>
-
-    <path d="M300 100 L300 125 L560 125" stroke="#a4442f" stroke-width="2" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M300 100 L300 125 L560 125" stroke="#a4442f" fill="none"/>
-    <text x="330" y="140" font-size="11" fill="#6b6b6b">Có</text>
-
-    <path d="M440 75 L470 75" stroke="#a4442f" stroke-width="2" marker-end="url(#a7)"/>
-    <path class="flow-spark" aria-hidden="true" d="M440 75 L470 75" stroke="#a4442f" fill="none"/>
-    <text x="450" y="65" font-size="11" fill="#6b6b6b">Không</text>
-
-    <rect x="475" y="50" width="120" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="535" y="80" text-anchor="middle">Tự thực thi</text>
-
-    <rect x="560" y="95" width="130" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="625" y="115" text-anchor="middle">Chờ con người</text>
-    <text x="625" y="131" text-anchor="middle">phê duyệt</text>
-
-    <defs>
-      <marker id="a7" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 297" role="img" aria-label="Approval gate: agent đề xuất hành động rủi ro cao, con người phê duyệt trước khi thực thi">
+<defs><marker id="fd-16-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-16-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-16-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-16-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-16-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 75 L440 106" marker-end="url(#fd-16-0-core)"/><path class="flow-spark" d="M440 75 L440 106" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-human fd-route"><path class="fd-line" d="M440 157 V172 Q440 184 428 184 H254 Q242 184 242 196 V223" marker-end="url(#fd-16-0-human)"/><path class="flow-spark" d="M440 157 V172 Q440 184 428 184 H254 Q242 184 242 196 V223" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M440 157 V172 Q440 184 452 184 H626 Q638 184 638 196 V223" marker-end="url(#fd-16-0-data)"/><path class="flow-spark" d="M440 157 V172 Q440 184 452 184 H626 Q638 184 638 196 V223" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-card fd-neutral"><rect x="260" y="24" width="360" height="51" rx="12"/><text class="fd-title" x="440" y="54.5">Agent đề xuất</text></g>
+<g class="fd-card fd-human"><rect x="260" y="106" width="360" height="51" rx="12"/><text class="fd-title" x="440" y="136.5">Hành động rủi ro cao?</text></g>
+<g class="fd-card fd-human"><rect x="102" y="223" width="280" height="55" rx="12"/><text class="fd-title" x="242" y="255.5">Chờ con người phê duyệt</text></g>
+<g class="fd-card fd-data"><rect x="498" y="223" width="280" height="55" rx="12"/><text class="fd-title" x="638" y="255.5">Agent tự thực thi</text></g>
+<text class="fd-branch" x="277.0" y="210" text-anchor="middle">Có</text>
+<text class="fd-branch" x="673.0" y="210" text-anchor="middle">Không</text>
 </svg>
   </div>
 <figcaption>Approval gate: hành động rủi ro thấp agent tự thực thi; hành động rủi ro cao luôn dừng lại chờ

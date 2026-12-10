@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 21: AI trong vận hành &amp; bảo trì</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -56,47 +56,21 @@ nhỏ thành sự cố lớn hơn.
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Luồng incident triage: Alert kích hoạt agent tra log, lịch sử deploy, runbook, tổng hợp báo cáo cho người trực quyết định">
-<svg viewBox="0 0 700 200" role="img" aria-label="Luồng incident triage: Alert kích hoạt agent tra log, lịch sử deploy, runbook, tổng hợp báo cáo cho người trực quyết định">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
-    <rect x="10" y="70" width="110" height="45" rx="6" fill="#fbeaea" stroke="#a4442f"/>
-    <text x="65" y="97" text-anchor="middle" font-weight="700">Alert kích hoạt</text>
-
-    <path d="M120 92 L150 92" stroke="#a4442f" stroke-width="1.5" marker-end="url(#ic1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M120 92 L150 92" stroke="#a4442f" fill="none"/>
-
-    <rect x="155" y="20" width="140" height="38" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="225" y="43" text-anchor="middle" font-size="11">tra_log_gan_day()</text>
-
-    <rect x="155" y="70" width="140" height="38" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="225" y="93" text-anchor="middle" font-size="11">tra_lich_su_deploy()</text>
-
-    <rect x="155" y="120" width="140" height="38" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="225" y="143" text-anchor="middle" font-size="11">tra_runbook()</text>
-
-    <path d="M295 39 L330 90" stroke="#6b6b6b" stroke-width="1.2" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M295 39 L330 90" stroke="#6b6b6b" fill="none"/>
-    <path d="M295 92 L330 92" stroke="#6b6b6b" stroke-width="1.2" fill="none" marker-end="url(#ic1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M295 92 L330 92" stroke="#6b6b6b" fill="none"/>
-    <path d="M295 139 L330 95" stroke="#6b6b6b" stroke-width="1.2" fill="none"/>
-    <path class="flow-spark" aria-hidden="true" d="M295 139 L330 95" stroke="#6b6b6b" fill="none"/>
-
-    <rect x="335" y="70" width="150" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="410" y="88" text-anchor="middle" font-weight="700" font-size="11">Tổng hợp báo cáo</text>
-    <text x="410" y="103" text-anchor="middle" font-size="10">ngắn gọn cho on-call</text>
-
-    <path d="M485 92 L515 92" stroke="#a4442f" stroke-width="1.5" marker-end="url(#ic1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M485 92 L515 92" stroke="#a4442f" fill="none"/>
-
-    <rect x="520" y="70" width="170" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="605" y="88" text-anchor="middle" font-weight="700" font-size="11">Người trực quyết định</text>
-    <text x="605" y="103" text-anchor="middle" font-size="10">hành động khắc phục</text>
-
-    <defs>
-      <marker id="ic1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 307" role="img" aria-label="Luồng incident triage: Alert kích hoạt agent tra log, lịch sử deploy, runbook, tổng hợp báo cáo cho người trực quyết định">
+<defs><marker id="fd-21-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-21-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-21-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-21-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-21-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M159 138 L190 138 L190 52 L234 52" marker-end="url(#fd-21-0-data)"/><path class="flow-spark" d="M159 138 L190 138 L190 52 L234 52" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M414 52 L458 52 L458 138 L492 138" marker-end="url(#fd-21-0-data)"/><path class="flow-spark" d="M414 52 L458 52 L458 138 L492 138" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M159 150 L190 150 L190 151 L234 151" marker-end="url(#fd-21-0-data)"/><path class="flow-spark" d="M159 150 L190 150 L190 151 L234 151" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M414 151 L458 151 L458 150 L492 150" marker-end="url(#fd-21-0-data)"/><path class="flow-spark" d="M414 151 L458 151 L458 150 L492 150" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M159 162 L190 162 L190 250 L234 250" marker-end="url(#fd-21-0-data)"/><path class="flow-spark" d="M159 162 L190 162 L190 250 L234 250" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M414 250 L458 250 L458 162 L492 162" marker-end="url(#fd-21-0-data)"/><path class="flow-spark" d="M414 250 L458 250 L458 162 L492 162" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-edge fd-human fd-route"><path class="fd-line" d="M649 150 L707 150" marker-end="url(#fd-21-0-human)"/><path class="flow-spark" d="M649 150 L707 150" aria-hidden="true" style="--delay:-0.72s"/></g>
+<g class="fd-card fd-warn"><rect x="25" y="117" width="134" height="66" rx="12"/><text class="fd-title" x="92" y="155">Alert kích hoạt</text></g>
+<g class="fd-card fd-data"><rect x="234" y="24" width="180" height="56" rx="12"/><text class="fd-title" x="324" y="57">Tra log gần đây</text></g>
+<g class="fd-card fd-data"><rect x="234" y="123" width="180" height="56" rx="12"/><text class="fd-title" x="324" y="156">Tra lịch sử deploy</text></g>
+<g class="fd-card fd-data"><rect x="234" y="222" width="180" height="56" rx="12"/><text class="fd-title" x="324" y="255">Tra runbook</text></g>
+<g class="fd-card fd-core"><rect x="492" y="117" width="157" height="66" rx="12"/><text class="fd-title" x="570.5" y="145">Tóm tắt báo cáo</text><text class="fd-sub" x="570.5" y="165">cho on-call</text></g>
+<g class="fd-card fd-human"><rect x="707" y="117" width="151" height="66" rx="12"/><text class="fd-title" x="782.5" y="145">Người trực</text><text class="fd-sub" x="782.5" y="165">quyết định xử lý</text></g>
 </svg>
   </div>
 <figcaption>Agent chỉ tổng hợp bối cảnh (3 nguồn song song) — hành động khắc phục cuối cùng luôn do con

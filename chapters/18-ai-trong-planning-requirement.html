@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 18: AI trong planning &amp; requirement</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -21,38 +21,15 @@ review không biết chấm điểm theo tiêu chí gì.</p>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Luồng từ ý tưởng thô đến yêu cầu đã duyệt: ý tưởng thô, AI chuyển thành user story và câu hỏi làm rõ, product owner trả lời, yêu cầu sẵn sàng cho Planner agent">
-<svg viewBox="0 0 700 110" role="img" aria-label="Luồng từ ý tưởng thô đến yêu cầu đã duyệt: ý tưởng thô, AI chuyển thành user story và câu hỏi làm rõ, product owner trả lời, yêu cầu sẵn sàng cho Planner agent">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
-    <rect x="5" y="30" width="150" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="80" y="50" text-anchor="middle" font-weight="700">Ý tưởng thô</text>
-    <text x="80" y="66" text-anchor="middle" font-size="10">(1-2 câu từ PO)</text>
-
-    <path d="M160 55 L190 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#rq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M160 55 L190 55" stroke="#a4442f" fill="none"/>
-
-    <rect x="195" y="30" width="180" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="285" y="50" text-anchor="middle" font-weight="700">User story + câu hỏi</text>
-    <text x="285" y="66" text-anchor="middle" font-size="10">làm rõ (AI sinh)</text>
-
-    <path d="M380 55 L410 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#rq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M380 55 L410 55" stroke="#a4442f" fill="none"/>
-
-    <rect x="415" y="30" width="150" height="50" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="490" y="50" text-anchor="middle" font-weight="700">PO trả lời câu hỏi</text>
-
-    <path d="M570 55 L600 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#rq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M570 55 L600 55" stroke="#a4442f" fill="none"/>
-
-    <rect x="605" y="30" width="90" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="650" y="50" text-anchor="middle" font-size="11" font-weight="700">Sẵn sàng</text>
-    <text x="650" y="66" text-anchor="middle" font-size="10">cho Chương 19-20</text>
-
-    <defs>
-      <marker id="rq1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 137" role="img" aria-label="Luồng từ ý tưởng thô đến yêu cầu đã duyệt: ý tưởng thô, AI chuyển thành user story và câu hỏi làm rõ, product owner trả lời, yêu cầu sẵn sàng cho Planner agent">
+<defs><marker id="fd-18-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-18-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-18-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-18-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-18-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M211 62 L243 62" marker-end="url(#fd-18-0-core)"/><path class="flow-spark" d="M211 62 L243 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M424 62 L456 62" marker-end="url(#fd-18-0-core)"/><path class="flow-spark" d="M424 62 L456 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M637 62 L669 62" marker-end="url(#fd-18-0-core)"/><path class="flow-spark" d="M637 62 L669 62" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="120.5" y="57">Ý tưởng thô</text><text class="fd-sub" x="120.5" y="77">1–2 câu từ PO</text></g>
+<g class="fd-card fd-core"><rect x="243.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="333.5" y="57">AI đề xuất</text><text class="fd-sub" x="333.5" y="77">User story và câu hỏi</text></g>
+<g class="fd-card fd-human"><rect x="456.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="546.5" y="57">PO trả lời</text><text class="fd-sub" x="546.5" y="77">Làm rõ yêu cầu</text></g>
+<g class="fd-card fd-data"><rect x="669.0" y="26" width="181.0" height="72" rx="12"/><text class="fd-title" x="759.5" y="57">Sẵn sàng</text><text class="fd-sub" x="759.5" y="77">Chương 19–20</text></g>
 </svg>
   </div>
 <figcaption>Bước "PO trả lời câu hỏi" không thể bỏ qua — đây chính là bước ngăn lỗ hổng requirement biến

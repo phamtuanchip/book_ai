@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 7: Prompting cho code</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -21,59 +21,25 @@ trình phổ biến nhất: sinh code mới, giải thích code, refactor, sinh 
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ chọn loại prompt phù hợp theo tình huống lập trình">
-<svg viewBox="0 0 700 210" role="img" aria-label="Sơ đồ chọn loại prompt phù hợp theo tình huống lập trình">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#232323">
-    <rect x="280" y="5" width="140" height="40" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="350" y="30" text-anchor="middle">Tình huống của bạn?</text>
-
-    <path d="M300 45 L100 90" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M300 45 L100 90" stroke="#6b6b6b" fill="none"/>
-    <path d="M330 45 L250 90" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M330 45 L250 90" stroke="#6b6b6b" fill="none"/>
-    <path d="M370 45 L450 90" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M370 45 L450 90" stroke="#6b6b6b" fill="none"/>
-    <path d="M400 45 L600 90" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M400 45 L600 90" stroke="#6b6b6b" fill="none"/>
-
-    <rect x="15" y="93" width="150" height="40" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="90" y="118" text-anchor="middle" font-size="11">Code chưa có gì</text>
-
-    <rect x="175" y="93" width="150" height="40" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="250" y="118" text-anchor="middle" font-size="11">Code lạ, khó hiểu</text>
-
-    <rect x="375" y="93" width="150" height="40" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="450" y="118" text-anchor="middle" font-size="11">Code chạy nhưng lỗi</text>
-
-    <rect x="535" y="93" width="150" height="40" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="610" y="118" text-anchor="middle" font-size="11">Code chạy đúng, cần cải thiện</text>
-
-    <path d="M90 133 L90 158" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M90 133 L90 158" stroke="#6b6b6b" fill="none"/>
-    <path d="M250 133 L250 158" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M250 133 L250 158" stroke="#6b6b6b" fill="none"/>
-    <path d="M450 133 L450 158" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M450 133 L450 158" stroke="#6b6b6b" fill="none"/>
-    <path d="M610 133 L610 158" stroke="#6b6b6b" stroke-width="1.3" marker-end="url(#c1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M610 133 L610 158" stroke="#6b6b6b" fill="none"/>
-
-    <rect x="15" y="161" width="150" height="38" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="90" y="184" text-anchor="middle" font-weight="700" font-size="11.5">Sinh code mới</text>
-
-    <rect x="175" y="161" width="150" height="38" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="250" y="184" text-anchor="middle" font-weight="700" font-size="11.5">Giải thích code</text>
-
-    <rect x="375" y="161" width="150" height="38" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="450" y="184" text-anchor="middle" font-weight="700" font-size="11.5">Debug</text>
-
-    <rect x="535" y="161" width="150" height="38" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="610" y="184" text-anchor="middle" font-weight="700" font-size="11.5">Refactor / Sinh test</text>
-
-    <defs>
-      <marker id="c1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#6b6b6b"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 307" role="img" aria-label="Sơ đồ chọn loại prompt phù hợp theo tình huống lập trình">
+<defs><marker id="fd-07-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-07-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-07-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-07-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-07-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 80 V99 Q440 111 428 111 H132.5 Q120.5 111 120.5 123 V139" marker-end="url(#fd-07-0-core)"/><path class="flow-spark" d="M440 80 V99 Q440 111 428 111 H132.5 Q120.5 111 120.5 123 V139" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 80 V99 Q440 111 428 111 H345.5 Q333.5 111 333.5 123 V139" marker-end="url(#fd-07-0-core)"/><path class="flow-spark" d="M440 80 V99 Q440 111 428 111 H345.5 Q333.5 111 333.5 123 V139" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 80 V99 Q440 111 452 111 H534.5 Q546.5 111 546.5 123 V139" marker-end="url(#fd-07-0-core)"/><path class="flow-spark" d="M440 80 V99 Q440 111 452 111 H534.5 Q546.5 111 546.5 123 V139" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 80 V99 Q440 111 452 111 H747.5 Q759.5 111 759.5 123 V139" marker-end="url(#fd-07-0-core)"/><path class="flow-spark" d="M440 80 V99 Q440 111 452 111 H747.5 Q759.5 111 759.5 123 V139" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M120.5 199 L120.5 228" marker-end="url(#fd-07-0-data)"/><path class="flow-spark" d="M120.5 199 L120.5 228" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M333.5 199 L333.5 228" marker-end="url(#fd-07-0-data)"/><path class="flow-spark" d="M333.5 199 L333.5 228" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M546.5 199 L546.5 228" marker-end="url(#fd-07-0-data)"/><path class="flow-spark" d="M546.5 199 L546.5 228" aria-hidden="true" style="--delay:-0.72s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M759.5 199 L759.5 228" marker-end="url(#fd-07-0-data)"/><path class="flow-spark" d="M759.5 199 L759.5 228" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-card fd-neutral"><rect x="300" y="24" width="280" height="56" rx="12"/><text class="fd-title" x="440" y="57">Tình huống của bạn?</text></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="139" width="181.0" height="60" rx="12"/><text class="fd-title" x="120.5" y="174">Chưa có code</text></g>
+<g class="fd-card fd-core"><rect x="243.0" y="139" width="181.0" height="60" rx="12"/><text class="fd-title" x="333.5" y="174">Code lạ / khó hiểu</text></g>
+<g class="fd-card fd-core"><rect x="456.0" y="139" width="181.0" height="60" rx="12"/><text class="fd-title" x="546.5" y="174">Code chạy nhưng lỗi</text></g>
+<g class="fd-card fd-core"><rect x="669.0" y="139" width="181.0" height="60" rx="12"/><text class="fd-title" x="759.5" y="164">Code chạy đúng</text><text class="fd-sub" x="759.5" y="184">cần cải thiện</text></g>
+<g class="fd-card fd-data"><rect x="30.0" y="228" width="181.0" height="54" rx="12"/><text class="fd-title" x="120.5" y="260">Sinh code mới</text></g>
+<g class="fd-card fd-data"><rect x="243.0" y="228" width="181.0" height="54" rx="12"/><text class="fd-title" x="333.5" y="260">Giải thích code</text></g>
+<g class="fd-card fd-data"><rect x="456.0" y="228" width="181.0" height="54" rx="12"/><text class="fd-title" x="546.5" y="260">Debug</text></g>
+<g class="fd-card fd-data"><rect x="669.0" y="228" width="181.0" height="54" rx="12"/><text class="fd-title" x="759.5" y="260">Refactor / Sinh test</text></g>
 </svg>
   </div>
 <figcaption>5 tình huống lập trình phổ biến, mỗi tình huống có "công thức" prompt riêng — chi tiết bên

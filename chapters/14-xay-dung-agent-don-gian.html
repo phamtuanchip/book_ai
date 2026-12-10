@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chương 14: Xây dựng agent đơn giản</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -156,55 +156,28 @@ giao hàng thì báo cho khách qua email". Sơ đồ tuần tự dưới đây 
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Sơ đồ tuần tự: User gửi yêu cầu, Agent gọi tool get_order_status rồi send_notification, trả lời User">
-<svg viewBox="0 0 700 320" role="img" aria-label="Sơ đồ tuần tự: User gửi yêu cầu, Agent gọi tool get_order_status rồi send_notification, trả lời User">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
-    <!-- lifelines -->
-    <line x1="80" y1="40" x2="80" y2="300" stroke="#e2ddd3" stroke-width="1.5"/>
-    <line x1="350" y1="40" x2="350" y2="300" stroke="#e2ddd3" stroke-width="1.5"/>
-    <line x1="600" y1="40" x2="600" y2="300" stroke="#e2ddd3" stroke-width="1.5"/>
-
-    <rect x="30" y="10" width="100" height="28" rx="5" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="80" y="29" text-anchor="middle" font-weight="700">User</text>
-    <rect x="290" y="10" width="120" height="28" rx="5" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="350" y="29" text-anchor="middle" font-weight="700">Agent</text>
-    <rect x="540" y="10" width="120" height="28" rx="5" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="600" y="29" text-anchor="middle" font-weight="700">Tools</text>
-
-    <path d="M80 55 L345 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M80 55 L345 55" stroke="#a4442f" fill="none"/>
-    <text x="215" y="48" text-anchor="middle" font-size="10.5">"Kiểm tra đơn #4471, báo khách nếu trễ"</text>
-
-    <path d="M350 75 L595 75" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M350 75 L595 75" stroke="#a4442f" fill="none"/>
-    <text x="470" y="68" text-anchor="middle" font-size="10.5">get_order_status(4471)</text>
-
-    <path d="M600 95 L355 95" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#sq1)" stroke-dasharray="3 3"/>
-    <path class="flow-spark" aria-hidden="true" d="M600 95 L355 95" stroke="#6b6b6b" fill="none"/>
-    <text x="470" y="88" text-anchor="middle" font-size="10.5">{status: "delayed", email: "a@x.com"}</text>
-
-    <text x="470" y="120" text-anchor="middle" font-size="10.5" fill="#6b6b6b">Agent Plan: trạng thái "delayed" → cần gửi thông báo</text>
-
-    <path d="M350 145 L595 145" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M350 145 L595 145" stroke="#a4442f" fill="none"/>
-    <text x="470" y="138" text-anchor="middle" font-size="10.5">send_notification(a@x.com, "Đơn #4471 bị trễ...")</text>
-
-    <path d="M600 165 L355 165" stroke="#6b6b6b" stroke-width="1.5" marker-end="url(#sq1)" stroke-dasharray="3 3"/>
-    <path class="flow-spark" aria-hidden="true" d="M600 165 L355 165" stroke="#6b6b6b" fill="none"/>
-    <text x="470" y="158" text-anchor="middle" font-size="10.5">{sent: true}</text>
-
-    <path d="M350 195 L85 195" stroke="#a4442f" stroke-width="1.5" marker-end="url(#sq1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M350 195 L85 195" stroke="#a4442f" fill="none"/>
-    <text x="215" y="188" text-anchor="middle" font-size="10.5">"Đơn #4471 đang trễ, đã gửi email báo khách."</text>
-
-    <text x="350" y="230" text-anchor="middle" fill="#6b6b6b" font-size="11">2 vòng lặp Plan→Act→Observe (Chương 12) trước khi trả lời cuối cùng</text>
-    <text x="350" y="248" text-anchor="middle" fill="#6b6b6b" font-size="11">— nếu status "on_time", agent sẽ KHÔNG gọi send_notification (đúng system prompt)</text>
-
-    <defs>
-      <marker id="sq1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 528" role="img" aria-label="Sơ đồ tuần tự: User gửi yêu cầu, Agent gọi tool get_order_status rồi send_notification, trả lời User">
+<defs><marker id="fd-14-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-14-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-14-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-14-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-14-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<path class="fd-lifeline" d="M85 71 V477"/>
+<path class="fd-lifeline" d="M440 71 V477"/>
+<path class="fd-lifeline" d="M795 71 V477"/>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M85 111 L440 111" marker-end="url(#fd-14-0-core)"/><path class="flow-spark" d="M85 111 L440 111" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 172 L795 172" marker-end="url(#fd-14-0-core)"/><path class="flow-spark" d="M440 172 L795 172" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M795 234 L440 234" marker-end="url(#fd-14-0-data)"/><path class="flow-spark" d="M795 234 L440 234" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M440 336 L795 336" marker-end="url(#fd-14-0-core)"/><path class="flow-spark" d="M440 336 L795 336" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M795 398 L440 398" marker-end="url(#fd-14-0-data)"/><path class="flow-spark" d="M795 398 L440 398" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-edge fd-data fd-route"><path class="fd-line" d="M440 459 L85 459" marker-end="url(#fd-14-0-data)"/><path class="flow-spark" d="M440 459 L85 459" aria-hidden="true" style="--delay:-0.60s"/></g>
+<g class="fd-card fd-neutral"><rect x="15" y="18" width="140" height="52" rx="12"/><text class="fd-title" x="85" y="49">Người dùng</text></g>
+<g class="fd-card fd-neutral"><rect x="370" y="18" width="140" height="52" rx="12"/><text class="fd-title" x="440" y="49">Agent</text></g>
+<g class="fd-card fd-neutral"><rect x="725" y="18" width="140" height="52" rx="12"/><text class="fd-title" x="795" y="49">Tools</text></g>
+<g class="fd-card fd-human"><rect x="228" y="259" width="424" height="48" rx="12"/><text class="fd-title" x="440" y="288">Agent lập lại kế hoạch dựa trên kết quả</text></g>
+<text class="fd-clear" x="262.5" y="99" text-anchor="middle">Kiểm tra đơn #4471, báo khách nếu trễ</text>
+<text class="fd-clear" x="617.5" y="160" text-anchor="middle">get_order_status(4471)</text>
+<text class="fd-clear" x="617.5" y="222" text-anchor="middle">Kết quả: đơn bị trễ</text>
+<text class="fd-clear" x="617.5" y="324" text-anchor="middle">send_notification(…) nếu đơn bị trễ</text>
+<text class="fd-clear" x="617.5" y="386" text-anchor="middle">Kết quả: đã gửi thông báo</text>
+<text class="fd-clear" x="262.5" y="447" text-anchor="middle">Đơn bị trễ, đã gửi email báo khách</text>
+<text class="fd-note" x="440" y="510" text-anchor="middle">Nếu đơn đúng hạn, agent không gọi công cụ gửi thông báo.</text>
 </svg>
   </div>
 <figcaption>Nét liền = lời gọi; nét đứt = kết quả trả về. Agent chỉ gọi <code>send_notification</code> vì

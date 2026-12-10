@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Phụ lục E: Prompt Engineering như một nghề</title>
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="../assets/flow.css?v=2026-12.1">
+<link rel="stylesheet" href="../assets/flow.css?v=2026.12.2">
 </head>
 <body>
 <div class="page">
@@ -69,46 +69,19 @@ giống hệt code:</p>
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Vòng đời prompt giống CI/CD: Draft, Test với golden set, Review, Deploy, Monitor, quay lại Draft nếu cần điều chỉnh">
-<svg viewBox="0 0 700 130" role="img" aria-label="Vòng đời prompt giống CI/CD: Draft, Test với golden set, Review, Deploy, Monitor, quay lại Draft nếu cần điều chỉnh">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
-    <rect x="5" y="40" width="110" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="60" y="67" text-anchor="middle">Draft prompt</text>
-
-    <path d="M120 62 L145 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#pe1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M120 62 L145 62" stroke="#a4442f" fill="none"/>
-
-    <rect x="150" y="40" width="120" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="210" y="58" text-anchor="middle">Test với</text>
-    <text x="210" y="73" text-anchor="middle" font-size="10.5">golden set</text>
-
-    <path d="M275 62 L300 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#pe1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M275 62 L300 62" stroke="#a4442f" fill="none"/>
-
-    <rect x="305" y="40" width="100" height="45" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="355" y="67" text-anchor="middle">Review</text>
-
-    <path d="M410 62 L435 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#pe1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M410 62 L435 62" stroke="#a4442f" fill="none"/>
-
-    <rect x="440" y="40" width="100" height="45" rx="6" fill="#eef6ee" stroke="#3f7d3f"/>
-    <text x="490" y="67" text-anchor="middle">Deploy</text>
-
-    <path d="M545 62 L570 62" stroke="#a4442f" stroke-width="1.5" marker-end="url(#pe1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M545 62 L570 62" stroke="#a4442f" fill="none"/>
-
-    <rect x="575" y="40" width="115" height="45" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="632" y="67" text-anchor="middle">Monitor</text>
-
-    <path d="M632 85 C 632 115, 60 115, 60 85" stroke="#6b6b6b" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#pe1)"/>
-    <path class="flow-spark" aria-hidden="true" d="M632 85 C 632 115, 60 115, 60 85" stroke="#6b6b6b" fill="none"/>
-    <text x="350" y="118" text-anchor="middle" fill="#6b6b6b" font-size="11">Phát hiện lệch chất lượng ở bước Monitor → quay lại Draft</text>
-
-    <defs>
-      <marker id="pe1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 188" role="img" aria-label="Vòng đời prompt giống CI/CD: Draft, Test với golden set, Review, Deploy, Monitor, quay lại Draft nếu cần điều chỉnh">
+<defs><marker id="fd-E-0-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-0-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-0-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-0-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-0-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M168.4 62 L200.4 62" marker-end="url(#fd-E-0-core)"/><path class="flow-spark" d="M168.4 62 L200.4 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M338.8 62 L370.8 62" marker-end="url(#fd-E-0-core)"/><path class="flow-spark" d="M338.8 62 L370.8 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M509.2 62 L541.2 62" marker-end="url(#fd-E-0-core)"/><path class="flow-spark" d="M509.2 62 L541.2 62" aria-hidden="true" style="--delay:-0.24s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M679.6 62 L711.6 62" marker-end="url(#fd-E-0-core)"/><path class="flow-spark" d="M679.6 62 L711.6 62" aria-hidden="true" style="--delay:-0.36s"/></g>
+<g class="fd-edge fd-neutral fd-feedback"><path class="fd-line" d="M780.8 98 V131 Q780.8 145 766.8 145 H113.2 Q99.2 145 99.2 131 V98" marker-end="url(#fd-E-0-neutral)"/><path class="flow-spark" d="M780.8 98 V131 Q780.8 145 766.8 145 H113.2 Q99.2 145 99.2 131 V98" aria-hidden="true" style="--delay:-0.48s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="138.4" height="72" rx="12"/><text class="fd-title" x="99.2" y="67">Draft prompt</text></g>
+<g class="fd-card fd-core"><rect x="200.4" y="26" width="138.4" height="72" rx="12"/><text class="fd-title" x="269.6" y="57">Test</text><text class="fd-sub" x="269.6" y="77">Golden set</text></g>
+<g class="fd-card fd-human"><rect x="370.8" y="26" width="138.4" height="72" rx="12"/><text class="fd-title" x="440" y="67">Review</text></g>
+<g class="fd-card fd-core"><rect x="541.2" y="26" width="138.4" height="72" rx="12"/><text class="fd-title" x="610.4" y="67">Deploy</text></g>
+<g class="fd-card fd-data"><rect x="711.6" y="26" width="138.4" height="72" rx="12"/><text class="fd-title" x="780.8" y="67">Monitor</text></g>
+<text class="fd-note" x="440.00000000000006" y="170" text-anchor="middle">Nếu chất lượng lệch ở Monitor, quay lại Draft.</text>
 </svg>
   </div>
 <figcaption>Vòng đời prompt lặp lại chính cấu trúc CI/CD của code (Chương 20) — không phải trùng hợp, vì
@@ -176,32 +149,13 @@ không nằm ở cách diễn đạt prompt mà ở việc mô hình không có 
 <figure class="flow-figure">
   <label class="flow-control"><input type="checkbox" checked> <span>Hiệu ứng đường nối</span></label>
   <div class="flow-canvas" tabindex="0" role="region" aria-label="Lộ trình nghề nghiệp: từ Applyer cá nhân, qua Prompt Engineer chuyên trách, đến AI SDLC Architect và Manager">
-<svg viewBox="0 0 700 110" role="img" aria-label="Lộ trình nghề nghiệp: từ Applyer cá nhân, qua Prompt Engineer chuyên trách, đến AI SDLC Architect và Manager">
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#232323">
-    <rect x="5" y="30" width="180" height="50" rx="6" fill="#f1efe9" stroke="#e2ddd3"/>
-    <text x="95" y="50" text-anchor="middle" font-weight="700">Applyer cá nhân</text>
-    <text x="95" y="66" text-anchor="middle" font-size="10">Phần II</text>
-
-    <path d="M190 55 L220 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#pe2)"/>
-    <path class="flow-spark" aria-hidden="true" d="M190 55 L220 55" stroke="#a4442f" fill="none"/>
-
-    <rect x="225" y="30" width="220" height="50" rx="6" fill="#eef2f6" stroke="#2f5f8f"/>
-    <text x="335" y="50" text-anchor="middle" font-weight="700">Prompt Engineer chuyên trách</text>
-    <text x="335" y="66" text-anchor="middle" font-size="10">Phụ lục E</text>
-
-    <path d="M450 55 L480 55" stroke="#a4442f" stroke-width="1.5" marker-end="url(#pe2)"/>
-    <path class="flow-spark" aria-hidden="true" d="M450 55 L480 55" stroke="#a4442f" fill="none"/>
-
-    <rect x="485" y="30" width="210" height="50" rx="6" fill="#a4442f" stroke="#7a3223"/>
-    <text x="590" y="50" text-anchor="middle" font-weight="700" fill="#fff">AI SDLC Architect &amp; Manager</text>
-    <text x="590" y="66" text-anchor="middle" font-size="10" fill="#fff">Chương 25</text>
-
-    <defs>
-      <marker id="pe2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-        <path d="M0,0 L8,4 L0,8 z" fill="#a4442f"/>
-      </marker>
-    </defs>
-  </g>
+<svg class="fd" viewBox="0 0 880 141" role="img" aria-label="Lộ trình nghề nghiệp: từ Applyer cá nhân, qua Prompt Engineer chuyên trách, đến AI SDLC Architect và Manager">
+<defs><marker id="fd-E-1-core" class="fd-head fd-core" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-1-data" class="fd-head fd-data" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-1-human" class="fd-head fd-human" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-1-warn" class="fd-head fd-warn" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker><marker id="fd-E-1-neutral" class="fd-head fd-neutral" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L8 4 L0 8 L2 4 Z"/></marker></defs>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M282 62 L314 62" marker-end="url(#fd-E-1-core)"/><path class="flow-spark" d="M282 62 L314 62" aria-hidden="true" style="--delay:0.00s"/></g>
+<g class="fd-edge fd-core fd-route"><path class="fd-line" d="M566 62 L598 62" marker-end="url(#fd-E-1-core)"/><path class="flow-spark" d="M566 62 L598 62" aria-hidden="true" style="--delay:-0.12s"/></g>
+<g class="fd-card fd-neutral"><rect x="30.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="156" y="57">Applyer cá nhân</text><text class="fd-sub" x="156" y="77">Phần II</text></g>
+<g class="fd-card fd-core"><rect x="314.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="440" y="57">Prompt Engineer</text><text class="fd-sub" x="440" y="77">Phụ lục E</text></g>
+<g class="fd-card fd-data"><rect x="598.0" y="26" width="252.0" height="72" rx="12"/><text class="fd-title" x="724" y="57">AI SDLC Architect &amp; Manager</text><text class="fd-sub" x="724" y="77">Chương 25</text></g>
 </svg>
   </div>
 <figcaption>Prompt Engineer không phải một hướng đi khác với AI SDLC Architect &amp; Manager — đó là bước
